@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-03 21:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -7261,7 +7261,7 @@ msgstr "XML hatası bulundu"
 #, qt-format
 msgctxt "XMLTextEdit|"
 msgid "Check line %1 column %2 on string \"%3\"!"
-msgstr "%2 sütunundaki “%3” dizisinde bulunan %1 satırını denetle!"
+msgstr "%2. sütundaki “%3” dizgesinde bulunan %1 satırını denetle!"
 
 #: src/libraries/rwidgets/editors/noteeditor/format_OO_oasis_/XML_Editor.cpp:66
 msgctxt "XMLTextEdit|"
@@ -7552,7 +7552,7 @@ msgstr "İşbirliği"
 #: src/libraries/rwidgets/editors/sharededitor/document.cpp:295
 msgctxt "Document|"
 msgid "The string was not found."
-msgstr "Dizi bulunamadı."
+msgstr "Dizge bulunamadı."
 
 #: src/libraries/rwidgets/editors/sharededitor/document.ui:14
 msgctxt "Document|"
