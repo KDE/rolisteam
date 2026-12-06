@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-03 21:03+0300\n"
+"PO-Revision-Date: 2026-12-05 21:05+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -7297,7 +7297,7 @@ msgstr "Uzaklaştır CTRL/−"
 #: src/libraries/rwidgets/editors/noteeditor/format_OO_oasis_/XML_Editor.cpp:89
 msgctxt "XMLTextEdit|"
 msgid "Check xml syntax"
-msgstr "XML Sözdizimini Denetle"
+msgstr "XML Söz Dizimini Denetle"
 
 #: src/libraries/rwidgets/editors/noteeditor/src/notecontainer.cpp:41
 #, qt-format
@@ -7940,7 +7940,7 @@ msgstr "Düzen"
 #: src/libraries/rwidgets/editors/sharededitor/sharednote.ui:77
 msgctxt "SharedNote|"
 msgid "Syntax Highlighting..."
-msgstr "Sözdizim Vurgulaması…"
+msgstr "Söz Dizimi Vurgulama…"
 
 #: src/libraries/rwidgets/editors/sharededitor/sharednote.ui:97
 msgctxt "SharedNote|"
