@@ -1,155 +1,138 @@
 # SPDX-FileCopyrightText: 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2024-06-12 15:03+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-26 00:36+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 24.05.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Qt-Contexts: true\n"
 
 #: src/binaries/3DDicer/AliasesPage.qml:9
 msgctxt "AliasesPage|"
 msgid "Aliases"
-msgstr ""
+msgstr "Aliasy"
 
 #: src/binaries/3DDicer/AliasesPage.qml:20
-#, fuzzy
-#| msgctxt "DiceBookMarkModel|"
-#| msgid "Alias"
 msgctxt "AliasesPage|"
 msgid "Alias List"
-msgstr "Alias"
+msgstr "Seznam aliasů"
 
 #: src/binaries/3DDicer/AliasesPage.qml:36
 #, qt-format
 msgctxt "AliasesPage|"
 msgid "<b>%1</b><br/>%2 => %3<br/>Regex: %4"
-msgstr ""
+msgstr "<b>%1</b><br/>%2 => %3<br/>Regulární výraz: %4"
 
 #: src/binaries/3DDicer/AliasesPage.qml:36
 #, qt-format
 msgctxt "AliasesPage|"
 msgid "Alias #%1"
-msgstr ""
+msgstr "Alias #%1"
 
 #: src/binaries/3DDicer/AliasesPage.qml:37
 msgctxt "AliasesPage|"
 msgid "Pattern"
-msgstr ""
+msgstr "Vzorek"
 
 #: src/binaries/3DDicer/AliasesPage.qml:38
 msgctxt "AliasesPage|"
 msgid "Command"
-msgstr ""
+msgstr "Příkaz"
 
 #: src/binaries/3DDicer/AliasesPage.qml:39
 msgctxt "AliasesPage|"
 msgid "Off"
-msgstr ""
+msgstr "Vypnuto"
 
 #: src/binaries/3DDicer/AliasesPage.qml:39
 msgctxt "AliasesPage|"
 msgid "On"
-msgstr ""
+msgstr "Zapnuto"
 
 #: src/binaries/3DDicer/AliasesPage.qml:55
-#, fuzzy
-#| msgctxt "ChannelListPanel|"
-#| msgid "Edit Channel"
 msgctxt "AliasesPage|"
 msgid "Edit alias"
-msgstr "Upravit kanál"
+msgstr "Upravit alias"
 
 #: src/binaries/3DDicer/AliasesPage.qml:85
 msgctxt "AliasesPage|"
 msgid "Name:"
-msgstr ""
+msgstr "Název:"
 
 #: src/binaries/3DDicer/AliasesPage.qml:95
-#, fuzzy
-#| msgctxt "CharacterSheetModel|"
-#| msgid "Fields name"
 msgctxt "AliasesPage|"
 msgid "Set alias name"
-msgstr "Název pole"
+msgstr "Nastavit název aliasu"
 
 #: src/binaries/3DDicer/AliasesPage.qml:101
 msgctxt "AliasesPage|"
 msgid "Pattern:"
-msgstr ""
+msgstr "Vzorek:"
 
 #: src/binaries/3DDicer/AliasesPage.qml:112
 msgctxt "AliasesPage|"
 msgid "Pattern which triggers the replace."
-msgstr ""
+msgstr "Vzor, který spustí nahrazení."
 
 #: src/binaries/3DDicer/AliasesPage.qml:118
 msgctxt "AliasesPage|"
 msgid "Command:"
-msgstr ""
+msgstr "Příkaz:"
 
 #: src/binaries/3DDicer/AliasesPage.qml:129
-#, fuzzy
-#| msgctxt "Campaign|"
-#| msgid "Command"
 msgctxt "AliasesPage|"
 msgid "Real command"
-msgstr "Příkaz"
+msgstr "Reálný příkaz"
 
 #: src/binaries/3DDicer/AliasesPage.qml:135
 msgctxt "AliasesPage|"
 msgid "Regular expression"
-msgstr ""
+msgstr "Regulární výraz"
 
 #: src/binaries/3DDicer/AliasesPage.qml:142
 #: src/binaries/3DDicer/AliasesPage.qml:147
 msgctxt "AliasesPage|"
 msgid "Disable"
-msgstr ""
+msgstr "Zakázat"
 
 #: src/binaries/3DDicer/AliasesPage.qml:154
 msgctxt "AliasesPage|"
 msgid "Save and back"
-msgstr ""
+msgstr "Uložit a zpět"
 
 #: src/binaries/3DDicer/AliasesPage.qml:165
-#, fuzzy
-#| msgctxt "PlayerWidget|"
-#| msgid "Save Playlist"
 msgctxt "AliasesPage|"
 msgid "Save the alias"
-msgstr "Uložit seznam skladeb"
+msgstr "Uložit alias"
 
 #: src/binaries/3DDicer/AliasesPage.qml:175
 #: src/binaries/3DDicer/AliasesPage.qml:190
 msgctxt "AliasesPage|"
 msgid "Delete"
-msgstr ""
+msgstr "Smazat"
 
 #: src/binaries/3DDicer/AliasesPage.qml:214
-#, fuzzy
-#| msgctxt "DiceBookMarkModel|"
-#| msgid "Alias"
 msgctxt "AliasesPage|"
 msgid "Add alias"
-msgstr "Alias"
+msgstr "Přidat alias"
 
 #: src/binaries/3DDicer/dicemaincontroller.cpp:345
 #: src/binaries/3DDicer/dicemaincontroller.cpp:367
 msgctxt "DiceMainController|"
 msgid "default"
-msgstr ""
+msgstr "výchozí"
 
 #: src/binaries/3DDicer/DiceRollPage.qml:9
 msgctxt "DiceRollPage|"
 msgid "Dice Rolls"
-msgstr ""
+msgstr "Hody kostkou"
 
 #: src/binaries/3DDicer/DiceRollPage.qml:18
 msgctxt "DiceRollPage|"
@@ -157,6 +140,8 @@ msgid ""
 "Roll dice:\n"
 "List with all results."
 msgstr ""
+"Hodit kostkou:\n"
+"Seznam všech výsledků."
 
 #: src/binaries/3DDicer/DiceRollPage.qml:30
 msgctxt "DiceRollPage|"
@@ -164,6 +149,8 @@ msgid ""
 "Result of our first roll.\n"
 "Press and Hold to rework this command."
 msgstr ""
+"Výsledek našeho prvního hodu.\n"
+"Stiskněte a podržte tlačítko, abyste tento příkaz zopakovali."
 
 #: src/binaries/3DDicer/DiceRollPage.qml:50
 msgctxt "DiceRollPage|"
@@ -171,6 +158,8 @@ msgid ""
 "Click here\n"
 "to display all details about the result."
 msgstr ""
+"Klikněte zde\n"
+"pro zobrazení všech podrobností o výsledku."
 
 #: src/binaries/3DDicer/DiceRollPage.qml:69
 msgctxt "DiceRollPage|"
@@ -178,21 +167,23 @@ msgid ""
 "Click here\n"
 "to roll again the command."
 msgstr ""
+"Klikněte zde\n"
+"pro opakování příkazu hodu."
 
 #: src/binaries/3DDicer/DiceRollPage.qml:133
 msgctxt "DiceRollPage|"
 msgid "Type your command e.g: 3d10…"
-msgstr ""
+msgstr "Zadejte příkaz, např.: 3d10…"
 
 #: src/binaries/3DDicer/DiceRollPage.qml:142
 msgctxt "DiceRollPage|"
 msgid "Type command here."
-msgstr ""
+msgstr "Zde zadejte příkaz."
 
 #: src/binaries/3DDicer/DiceRollPage.qml:149
 msgctxt "DiceRollPage|"
 msgid "Run"
-msgstr ""
+msgstr "Spustit"
 
 #: src/binaries/3DDicer/DiceRollPage.qml:165
 msgctxt "DiceRollPage|"
@@ -200,54 +191,53 @@ msgid ""
 "Click here\n"
 "to run the command."
 msgstr ""
+"Klikněte zde\n"
+"pro spuštění příkazu."
 
 #: src/binaries/3DDicer/MacrosPage.qml:9
 msgctxt "MacrosPage|"
 msgid "Macros"
-msgstr ""
+msgstr "Makra"
 
 #: src/binaries/3DDicer/MacrosPage.qml:18
-#, fuzzy
-#| msgctxt "MainWindow|"
-#| msgid "Character List"
 msgctxt "MacrosPage|"
 msgid "Macro List"
-msgstr "Seznam postav"
+msgstr "Seznam maker"
 
 #: src/binaries/3DDicer/MacrosPage.qml:35
 msgctxt "MacrosPage|"
 msgid "Name"
-msgstr ""
+msgstr "Název"
 
 #: src/binaries/3DDicer/MacrosPage.qml:37
 msgctxt "MacrosPage|"
 msgid "Set macro name."
-msgstr ""
+msgstr "Nastavit název makra."
 
 #: src/binaries/3DDicer/MacrosPage.qml:40
 msgctxt "MacrosPage|"
 msgid "Attack"
-msgstr ""
+msgstr "Útok"
 
 #: src/binaries/3DDicer/MacrosPage.qml:49
 msgctxt "MacrosPage|"
 msgid "command"
-msgstr ""
+msgstr "příkaz"
 
 #: src/binaries/3DDicer/MacrosPage.qml:51
 msgctxt "MacrosPage|"
 msgid "Set macro value."
-msgstr ""
+msgstr "Nastavit hodnotu makra."
 
 #: src/binaries/3DDicer/MacrosPage.qml:54
 msgctxt "MacrosPage|"
 msgid "1d20+3"
-msgstr ""
+msgstr "1d20+3"
 
 #: src/binaries/3DDicer/MacrosPage.qml:70
 msgctxt "MacrosPage|"
 msgid "Edit/Save current Macro"
-msgstr ""
+msgstr "Upravit/uložit aktuální makro"
 
 #: src/binaries/3DDicer/MacrosPage.qml:78
 msgctxt "MacrosPage|"
@@ -256,11 +246,14 @@ msgid ""
 "\n"
 "To remove it: Swipe right."
 msgstr ""
+"Přidat seznam maker\n"
+"\n"
+"Chcete-li jej odstranit: Přejeďte doprava."
 
 #: src/binaries/3DDicer/MacrosPage.qml:84
 msgctxt "MacrosPage|"
 msgid "Delete"
-msgstr ""
+msgstr "Smazat"
 
 #: src/binaries/3DDicer/MacrosPage.qml:99
 msgctxt "MacrosPage|"
@@ -268,11 +261,13 @@ msgid ""
 "To remove it:\n"
 " Swipe right and click on the button."
 msgstr ""
+"Chcete-li jej odstranit:\n"
+" Přejeďte doprava a klikněte na tlačítko."
 
 #: src/binaries/3DDicer/MacrosPage.qml:127
 msgctxt "MacrosPage|"
 msgid "Add empty macro"
-msgstr ""
+msgstr "Přidat prázdné makro"
 
 #: src/binaries/3DDicer/Main.qml:152
 msgctxt "Main|"
@@ -280,11 +275,13 @@ msgid ""
 "Tabbar:\n"
 "Each tab manages one main feature."
 msgstr ""
+"Panel karet: \n"
+"Každá karta slouží k ovládání jedné hlavní funkce."
 
 #: src/binaries/3DDicer/Main.qml:156
 msgctxt "Main|"
 msgid "Dice Rolls"
-msgstr ""
+msgstr "Hody kostkou"
 
 #: src/binaries/3DDicer/Main.qml:165
 msgctxt "Main|"
@@ -292,11 +289,13 @@ msgid ""
 "Roll dice:\n"
 "All results are displayed here."
 msgstr ""
+"Hodit kostkou:\n"
+"Všechny výsledky se zobrazí zde."
 
 #: src/binaries/3DDicer/Main.qml:174
 msgctxt "Main|"
 msgid "3D Dice"
-msgstr ""
+msgstr "3D kostka"
 
 #: src/binaries/3DDicer/Main.qml:182
 msgctxt "Main|"
@@ -304,11 +303,13 @@ msgid ""
 "3D Dice:\n"
 "Roll your dice in 3D."
 msgstr ""
+"3D kostka:\n"
+"Hoďte svou kostkou ve 3D."
 
 #: src/binaries/3DDicer/Main.qml:190
 msgctxt "Main|"
 msgid "Macros"
-msgstr ""
+msgstr "Makra"
 
 #: src/binaries/3DDicer/Main.qml:198
 msgctxt "Main|"
@@ -316,11 +317,13 @@ msgid ""
 "Macros:\n"
 "Preset of often used commands."
 msgstr ""
+"Makra:\n"
+"Předvolby často používaných příkazů."
 
 #: src/binaries/3DDicer/Main.qml:206
 msgctxt "Main|"
 msgid "Aliases"
-msgstr ""
+msgstr "Aliasy"
 
 #: src/binaries/3DDicer/Main.qml:214
 msgctxt "Main|"
@@ -328,11 +331,13 @@ msgid ""
 "Aliases:\n"
 "Shortcut commands"
 msgstr ""
+"Aliasy:\n"
+"Zkratky příkazů"
 
 #: src/binaries/3DDicer/Main.qml:222
 msgctxt "Main|"
 msgid "CharacterSheet"
-msgstr ""
+msgstr "Charakteristika postavy"
 
 #: src/binaries/3DDicer/Main.qml:230
 msgctxt "Main|"
@@ -340,21 +345,22 @@ msgid ""
 "CharacterSheet:\n"
 "Store character's values"
 msgstr ""
+"Charakteristika postavy:\n"
+"Uložit hodnoty postavy"
 
 #: src/binaries/3DDicer/Main.qml:238
 msgctxt "Main|"
 msgid "Settings"
-msgstr ""
+msgstr "Nastavení"
 
 #: src/binaries/3DDicer/Main.qml:246
-#, fuzzy
-#| msgctxt "PreferencesDialogBox|"
-#| msgid "Application Language*"
 msgctxt "Main|"
 msgid ""
 "Application Settings:\n"
 "Language, Version…"
-msgstr "Jazyk aplikace*"
+msgstr ""
+"Nastavení aplikace:\n"
+"Jazyk, verze…"
 
 #: src/binaries/3DDicer/model/dicealiasmodel.cpp:37
 #: src/libraries/core/src/model/dicealiasmodel.cpp:37
@@ -389,53 +395,47 @@ msgstr "Komentáře"
 #: src/binaries/3DDicer/PhysicsDicePage.qml:12
 msgctxt "PhysicsDicePage|"
 msgid "3D Dice"
-msgstr ""
+msgstr "3D kostka"
 
 #: src/binaries/3DDicer/PhysicsDicePage.qml:79
 msgctxt "PhysicsDicePage|"
 msgid "Dice Size:"
-msgstr ""
+msgstr "Velikost kostky:"
 
 #: src/binaries/3DDicer/PhysicsDicePage.qml:91
 msgctxt "PhysicsDicePage|"
 msgid "Change dice size."
-msgstr ""
+msgstr "Změnit velikost kostky."
 
 #: src/binaries/3DDicer/PhysicsDicePage.qml:133
 msgctxt "PhysicsDicePage|"
 msgid "Add or remove any type of dice."
-msgstr ""
+msgstr "Přidat nebo odebrat jakýkoli typ kostky."
 
 #: src/binaries/3DDicer/PhysicsDicePage.qml:216
-#, fuzzy
-#| msgctxt "MRichTextEdit|"
-#| msgid "Select an image"
 msgctxt "PhysicsDicePage|"
 msgid "Select all dice."
-msgstr "Vyberte obrázek"
+msgstr "Vybrat všechny kostky."
 
 #: src/binaries/3DDicer/PhysicsDicePage.qml:230
 msgctxt "PhysicsDicePage|"
 msgid "Selection by rectangle."
-msgstr ""
+msgstr "Výběr pomocí obdélníku."
 
 #: src/binaries/3DDicer/PhysicsDicePage.qml:243
-#, fuzzy
-#| msgctxt "FieldView|"
-#| msgid "Show/Hide"
 msgctxt "PhysicsDicePage|"
 msgid "Show/Hide menu."
-msgstr "Zobrazit / Skrýt"
+msgstr "Zobrazit/skrýt nabídku."
 
 #: src/binaries/3DDicer/ProfileSelector.qml:66
 msgctxt "ProfileSelector|"
 msgid "Last Profile"
-msgstr ""
+msgstr "Poslední profil"
 
 #: src/binaries/3DDicer/ProfileSelector.qml:66
 msgctxt "ProfileSelector|"
 msgid "Delete"
-msgstr ""
+msgstr "Smazat"
 
 #: src/binaries/3DDicer/SettingsPage.qml:9
 msgctxt "SettingsPage|"
@@ -446,61 +446,49 @@ msgstr "Nastavení"
 #: src/binaries/3DDicer/SettingsPage.qml:47
 msgctxt "SettingsPage|"
 msgid "Select Profile"
-msgstr ""
+msgstr "Vybrat profil"
 
 #: src/binaries/3DDicer/SettingsPage.qml:56
 msgctxt "SettingsPage|"
 msgid "App Settings"
-msgstr ""
+msgstr "Nastavení aplikace"
 
 #: src/binaries/3DDicer/SettingsPage.qml:60
-#, fuzzy
-#| msgctxt "TextEdit|"
-#| msgid "Application"
 msgctxt "SettingsPage|"
 msgid "Application Settings"
-msgstr "Aplikace"
+msgstr "Nastavení aplikace"
 
 #: src/binaries/3DDicer/SettingsPage.qml:74
 msgctxt "SettingsPage|"
 msgid "Dark Mode:"
-msgstr ""
+msgstr "Tmavý režim:"
 
 #: src/binaries/3DDicer/SettingsPage.qml:83
 msgctxt "SettingsPage|"
 msgid "Set/Unset dark mode."
-msgstr ""
+msgstr "Zapnout/vypnout tmavý režim."
 
 #: src/binaries/3DDicer/SettingsPage.qml:94
 msgctxt "SettingsPage|"
 msgid "Language:"
-msgstr ""
+msgstr "Jazyk:"
 
 #: src/binaries/3DDicer/SettingsPage.qml:109
-#, fuzzy
-#| msgctxt "campaign::AntagonistBoard|"
-#| msgid "Change Image"
 msgctxt "SettingsPage|"
 msgid "Change language."
-msgstr "Změnit obrázek"
+msgstr "Změnit jazyk."
 
 #: src/binaries/3DDicer/SettingsPage.qml:113
-#, fuzzy
-#| msgctxt "MainWindow|"
-#| msgid "Rolisteam"
 msgctxt "SettingsPage|"
 msgid "Roll on rolisteam:"
-msgstr "Rolisteam"
+msgstr "Hodit na rolisteamu:"
 
 #: src/binaries/3DDicer/SettingsPage.qml:123
 msgctxt "SettingsPage|"
 msgid "Ip:"
-msgstr ""
+msgstr "IP:"
 
 #: src/binaries/3DDicer/SettingsPage.qml:134
-#, fuzzy
-#| msgctxt "ConnectionForm|"
-#| msgid "Port:"
 msgctxt "SettingsPage|"
 msgid "Port:"
 msgstr "Port:"
@@ -508,12 +496,9 @@ msgstr "Port:"
 #: src/binaries/3DDicer/SettingsPage.qml:149
 msgctxt "SettingsPage|"
 msgid "Ui Tour:"
-msgstr ""
+msgstr "Ui Tour:"
 
 #: src/binaries/3DDicer/SettingsPage.qml:154
-#, fuzzy
-#| msgctxt "PreferencesDialogBox|"
-#| msgid "Start"
 msgctxt "SettingsPage|"
 msgid "Start"
 msgstr "Spustit"
@@ -521,97 +506,82 @@ msgstr "Spustit"
 #: src/binaries/3DDicer/SettingsPage.qml:163
 msgctxt "SettingsPage|"
 msgid "About"
-msgstr ""
+msgstr "O aplikaci"
 
 #: src/binaries/3DDicer/SettingsPage.qml:166
 msgctxt "SettingsPage|"
 msgid "Version information."
-msgstr ""
+msgstr "Informace o verzi."
 
 #: src/binaries/3DDicer/SettingsPage.qml:179
 msgctxt "SettingsPage|"
 msgid "Version:"
-msgstr ""
+msgstr "Verze:"
 
 #: src/binaries/3DDicer/SettingsPage.qml:187
 msgctxt "SettingsPage|"
 msgid "Date:"
-msgstr ""
+msgstr "Datum:"
 
 #: src/binaries/3DDicer/SettingsPage.qml:195
 msgctxt "SettingsPage|"
 msgid "Sha1:"
-msgstr ""
+msgstr "Sha1:"
 
 #: src/binaries/3DDicer/SettingsPage.qml:222
-#, fuzzy
-#| msgctxt "AntagonistBoard|"
-#| msgid "Add Property"
 msgctxt "SettingsPage|"
 msgid "Add Profile."
-msgstr "Přidat vlastnost"
+msgstr "Přidat profil."
 
 #: src/binaries/3DDicer/SettingsPage.qml:241
-#, fuzzy
-#| msgctxt "MainWindow|"
-#| msgid "online documentation"
 msgctxt "SettingsPage|"
 msgid "Documentation."
-msgstr "Online dokumentace"
+msgstr "Dokumentace."
 
 #: src/binaries/3DDicer/SheetPage.qml:9
 msgctxt "SheetPage|"
 msgid "Character Sheet"
-msgstr ""
+msgstr "Charakteristika postavy"
 
 #: src/binaries/3DDicer/SheetPage.qml:24
-#, fuzzy
-#| msgctxt "MainWindow|"
-#| msgid "Delete Item"
 msgctxt "SheetPage|"
 msgid "Sheet Item"
-msgstr "Smazat položku"
+msgstr "Položka seznamu charakteristik"
 
 #: src/binaries/3DDicer/SheetPage.qml:39
 msgctxt "SheetPage|"
 msgid "Key"
-msgstr ""
+msgstr "Klíč"
 
 #: src/binaries/3DDicer/SheetPage.qml:41 src/binaries/3DDicer/SheetPage.qml:56
-#, fuzzy
-#| msgctxt "UserListView|"
-#| msgid "Edit name"
 msgctxt "SheetPage|"
 msgid "Edit sheet Item name"
-msgstr "Upravit název"
+msgstr "Upravit název položky seznamu"
 
 #: src/binaries/3DDicer/SheetPage.qml:45
 msgctxt "SheetPage|"
 msgid "Intelligence"
-msgstr ""
+msgstr "Inteligence"
 
 #: src/binaries/3DDicer/SheetPage.qml:54
 msgctxt "SheetPage|"
 msgid "Value"
-msgstr ""
+msgstr "Hodnota"
 
 #: src/binaries/3DDicer/SheetPage.qml:72 src/binaries/3DDicer/SheetPage.qml:98
 msgctxt "SheetPage|"
 msgid "Save Sheet item"
-msgstr ""
+msgstr "Uložit položku seznamu"
 
 #: src/binaries/3DDicer/SheetPage.qml:85
 msgctxt "SheetPage|"
 msgid "Delete"
-msgstr ""
+msgstr "Smazat"
 
 #: src/binaries/3DDicer/SheetPage.qml:120
-#, fuzzy
-#| msgctxt "QObject|"
-#| msgid "add %1 item"
 msgctxt "SheetPage|"
 msgid "Add sheet item"
-msgstr "přidat %1 položku"
+msgstr "Přidat položku seznamu"
 
 #: src/binaries/mindmap/main.cpp:93 src/binaries/rcse/main.cpp:76
 msgctxt "QObject|"
@@ -621,12 +591,12 @@ msgstr "otevřít <soubor>."
 #: src/binaries/mindmap/Main.qml:23 src/binaries/mindmap/Main.qml:31
 msgctxt "Main|"
 msgid "MindMap (*.rmindmap *.rmap)"
-msgstr ""
+msgstr "Myšlenková mapa (*.rmindmap *.rmap)"
 
 #: src/binaries/mindmap/Main.qml:59
 msgctxt "Main|"
 msgid "Open MindMap"
-msgstr ""
+msgstr "Otevřít myšlenkovou mapu"
 
 #: src/binaries/mindmap/MindMap.qml:69
 msgctxt "MindMap|"
@@ -643,53 +613,53 @@ msgstr "Obrázky (*.png)"
 #, qt-format
 msgctxt "AutoFillerDialog|"
 msgid "Count: %1"
-msgstr ""
+msgstr "Počet: %1"
 
 #: src/binaries/rcse/autofillerdialog.ui:14
 msgctxt "AutoFillerDialog|"
 msgid "Filler Assistant Dialog"
-msgstr ""
+msgstr "Dialog asistenta pro vyplnění"
 
 #: src/binaries/rcse/autofillerdialog.ui:35
 msgctxt "AutoFillerDialog|"
 msgid "Counter Start:"
-msgstr ""
+msgstr "Spuštění počítadla:"
 
 #: src/binaries/rcse/autofillerdialog.ui:49
 msgctxt "AutoFillerDialog|"
 msgid "Counter Step:"
-msgstr ""
+msgstr "Krok počítadla:"
 
 #: src/binaries/rcse/autofillerdialog.ui:82
 msgctxt "AutoFillerDialog|"
 msgid "Set All values"
-msgstr ""
+msgstr "Nastavit všechny hodnoty"
 
 #: src/binaries/rcse/autofillerdialog.ui:95
 msgctxt "AutoFillerDialog|"
 msgid "Replacement Rules"
-msgstr ""
+msgstr "Pravisla pro nahrazení"
 
 #: src/binaries/rcse/autofillerdialog.ui:109
 #: src/binaries/rcse/autofillerdialog.ui:116
 msgctxt "AutoFillerDialog|"
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #: src/binaries/rcse/autofillerdialog.ui:144
 msgctxt "AutoFillerDialog|"
 msgid "Result preview:"
-msgstr ""
+msgstr "Náhled výsledku:"
 
 #: src/binaries/rcse/autofillerdialog.ui:176
 msgctxt "AutoFillerDialog|"
 msgid "Add"
-msgstr ""
+msgstr "Přidat"
 
 #: src/binaries/rcse/autofillerdialog.ui:188
 msgctxt "AutoFillerDialog|"
 msgid "Remove"
-msgstr ""
+msgstr "Odstranit"
 
 #: src/binaries/rcse/borderlisteditor.cpp:28
 msgctxt "BorderListEditor|"
@@ -725,19 +695,19 @@ msgstr "Žádný"
 #, qt-format
 msgctxt "rcse::ImageController|"
 msgid "Image %1 has not the same size than the others"
-msgstr ""
+msgstr "Obrázek %1 nemá stejnou velikost jako ostatní"
 
 #: src/binaries/rcse/controllers/qmlgeneratorcontroller.cpp:24
 #: src/binaries/rcse/controllers/qmlgeneratorcontroller.cpp:173
 #, qt-format
 msgctxt "QmlGeneratorController|"
 msgid "The character value %1 has been defined to %2"
-msgstr ""
+msgstr "Hodnota postavy %1 byla nastavena na %2"
 
 #: src/binaries/rcse/controllers/rcseapplicationcontroller.cpp:38
 msgctxt "RcseApplicationController|"
 msgid "only the GM"
-msgstr ""
+msgstr "pouze GM"
 
 #: src/binaries/rcse/controllers/rcseapplicationcontroller.cpp:38
 msgctxt "RcseApplicationController|"
@@ -747,12 +717,12 @@ msgstr "Vše"
 #: src/binaries/rcse/data/characterlist.cpp:41
 msgctxt "CharacterList|"
 msgid "Mock Data"
-msgstr ""
+msgstr "Fiktivní data"
 
 #: src/binaries/rcse/data/mockcharacter.cpp:11
 msgctxt "MockCharacter|"
 msgid "unset Path"
-msgstr ""
+msgstr "zrušit nastavení cesty"
 
 #: src/binaries/rcse/data/mockcharacter.cpp:17
 msgctxt "MockCharacter|"
@@ -768,52 +738,52 @@ msgstr "červená"
 #, qt-format
 msgctxt "MockCharacter|"
 msgid "Shape has been added [name: %1, path: %2]"
-msgstr ""
+msgstr "Tvar byl přidán [název: %1, cesta: %2]"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:34
 msgctxt "AlignmentDelegate|"
 msgid "TopRight"
-msgstr ""
+msgstr "Vpravo nahoře"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:34
 msgctxt "AlignmentDelegate|"
 msgid "TopMiddle"
-msgstr ""
+msgstr "Nahoře uprostřed"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:34
 msgctxt "AlignmentDelegate|"
 msgid "TopLeft"
-msgstr ""
+msgstr "Vlevo nahoře"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:34
 msgctxt "AlignmentDelegate|"
 msgid "CenterRight"
-msgstr ""
+msgstr "Vpravo uprostřed"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:34
 msgctxt "AlignmentDelegate|"
 msgid "CenterMiddle"
-msgstr ""
+msgstr "Uprostřed"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:35
 msgctxt "AlignmentDelegate|"
 msgid "CenterLeft"
-msgstr ""
+msgstr "Vlevo uprostřed"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:35
 msgctxt "AlignmentDelegate|"
 msgid "BottomRight"
-msgstr ""
+msgstr "Vpravo dole"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:35
 msgctxt "AlignmentDelegate|"
 msgid "BottomMiddle"
-msgstr ""
+msgstr "Dole uprostřed"
 
 #: src/binaries/rcse/delegate/alignmentdelegate.cpp:35
 msgctxt "AlignmentDelegate|"
 msgid "BottomLeft"
-msgstr ""
+msgstr "Vlevo dole"
 
 #: src/binaries/rcse/delegate/pagedelegate.cpp:25
 #, qt-format
@@ -834,17 +804,17 @@ msgstr "Všechny strany"
 #: src/binaries/rcse/delegate/typedelegate.cpp:27
 msgctxt "TypeDelegate|"
 msgid "TextInput"
-msgstr ""
+msgstr "Textový vstup"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:27
 msgctxt "TypeDelegate|"
 msgid "TextField"
-msgstr ""
+msgstr "Textové pole"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:27
 msgctxt "TypeDelegate|"
 msgid "TextArea"
-msgstr ""
+msgstr "Textová oblast"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:27
 msgctxt "TypeDelegate|"
@@ -864,22 +834,22 @@ msgstr "Obrázek"
 #: src/binaries/rcse/delegate/typedelegate.cpp:28
 msgctxt "TypeDelegate|"
 msgid "RLabel"
-msgstr ""
+msgstr "RLabel"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:28
 msgctxt "TypeDelegate|"
 msgid "Dice Button"
-msgstr ""
+msgstr "Tlačítko kostky"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:28
 msgctxt "TypeDelegate|"
 msgid "Function Button"
-msgstr ""
+msgstr "Tlačítko funkce"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:28
 msgctxt "TypeDelegate|"
 msgid "WebView"
-msgstr ""
+msgstr "WebView"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:28
 msgctxt "TypeDelegate|"
@@ -894,22 +864,22 @@ msgstr "Skryté"
 #: src/binaries/rcse/delegate/typedelegate.cpp:29
 msgctxt "TypeDelegate|"
 msgid "Next Page Button"
-msgstr ""
+msgstr "Tlačítko další stránky"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:29
 msgctxt "TypeDelegate|"
 msgid "Previous Page Button"
-msgstr ""
+msgstr "Tlačítko předchozí stránky"
 
 #: src/binaries/rcse/delegate/typedelegate.cpp:85
 msgctxt "TypeDelegate|"
 msgid "Table"
-msgstr ""
+msgstr "Tabulka"
 
 #: src/binaries/rcse/dialog/aboutrcse.ui:14
 msgctxt "AboutRcse|"
 msgid "Rolisteam Character Sheet Editor"
-msgstr ""
+msgstr "Editor charakterů postav Rolisteam"
 
 #: src/binaries/rcse/dialog/aboutrcse.ui:20
 msgctxt "AboutRcse|"
@@ -921,6 +891,12 @@ msgid ""
 "CharacterSheet\"><span style=\" text-decoration: underline; color:#007af4;"
 "\">wiki.rolisteam.org</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p><span style=\" font-weight:600;\">Editor charakterůk "
+"postav pro Rolisteam</span></p><p><br/></p><p>Tento software slouží k "
+"vytváření charakterů postav pro Rolisteam v1.8 a novější verze. <br/>Prosím, "
+"prostudujte si dokumentaci na: <a href=\"http://wiki.rolisteam.org/index.php/"
+"En:CharacterSheet\"><span style=\" text-decoration: underline; color:#007af4;"
+"\">wiki.rolisteam.org</span></a></p></body></html>"
 
 #: src/binaries/rcse/dialog/aboutrcse.ui:33
 msgctxt "AboutRcse|"
@@ -999,7 +975,7 @@ msgstr "Upravit kód položky"
 #: src/binaries/rcse/dialog/columndefinitiondialog.cpp:121
 msgctxt "ColumnDefinitionDialog|"
 msgid "Table Properties"
-msgstr ""
+msgstr "Vlastnosti tabulky"
 
 #: src/binaries/rcse/dialog/columndefinitiondialog.ui:14
 msgctxt "ColumnDefinitionDialog|"
@@ -1019,7 +995,7 @@ msgstr "Počet sloupců:"
 #: src/binaries/rcse/dialog/columndefinitiondialog.ui:44
 msgctxt "ColumnDefinitionDialog|"
 msgid "Control Position"
-msgstr ""
+msgstr "Poloha ovládacího prvku"
 
 #: src/binaries/rcse/dialog/columndefinitiondialog.ui:52
 msgctxt "ColumnDefinitionDialog|"
@@ -1064,12 +1040,12 @@ msgstr "Vpravo dole"
 #: src/binaries/rcse/dialog/columndefinitiondialog.ui:112
 msgctxt "ColumnDefinitionDialog|"
 msgid "Column Definition:"
-msgstr ""
+msgstr "Definice sloupce:"
 
 #: src/binaries/rcse/dialog/pdfmanager.cpp:42
 msgctxt "PdfManager|"
 msgid "Load background from PDF"
-msgstr ""
+msgstr "Načíst pozadí z PDF"
 
 #: src/binaries/rcse/dialog/pdfmanager.cpp:43
 msgctxt "PdfManager|"
@@ -1079,7 +1055,7 @@ msgstr "Soubory PDF (*.pdf)"
 #: src/binaries/rcse/dialog/pdfmanager.ui:14
 msgctxt "PdfManager|"
 msgid "Export PDF background Dialog"
-msgstr ""
+msgstr "Dialog exportu pozadí do PDF"
 
 #: src/binaries/rcse/dialog/pdfmanager.ui:26
 msgctxt "PdfManager|"
@@ -1130,7 +1106,7 @@ msgstr "Aktuální stránka"
 #: src/binaries/rcse/dialog/sheetproperties.cpp:19
 msgctxt "SheetProperties|"
 msgid "Add Font file"
-msgstr ""
+msgstr "Přidat soubor písma"
 
 #: src/binaries/rcse/dialog/sheetproperties.ui:14
 msgctxt "SheetProperties|"
@@ -1140,32 +1116,32 @@ msgstr "Vlastnosti listu"
 #: src/binaries/rcse/dialog/sheetproperties.ui:26
 msgctxt "SheetProperties|"
 msgid "Fill width by default"
-msgstr ""
+msgstr "Vyplnit šířku jako výchozí"
 
 #: src/binaries/rcse/dialog/sheetproperties.ui:36
 msgctxt "SheetProperties|"
 msgid "Default scale:"
-msgstr ""
+msgstr "Výchozí měřítko:"
 
 #: src/binaries/rcse/dialog/sheetproperties.ui:85
 msgctxt "SheetProperties|"
 msgid "Additional Import:"
-msgstr ""
+msgstr "Další import:"
 
 #: src/binaries/rcse/dialog/sheetproperties.ui:119
 msgctxt "SheetProperties|"
 msgid "Additional Head Code:"
-msgstr ""
+msgstr "Další kód hlavičky:"
 
 #: src/binaries/rcse/dialog/sheetproperties.ui:146
 msgctxt "SheetProperties|"
 msgid "Additional Bottom Code:"
-msgstr ""
+msgstr "Další kód patičky:"
 
 #: src/binaries/rcse/dialog/sheetproperties.ui:171
 msgctxt "SheetProperties|"
 msgid "Embedded Fonts:"
-msgstr ""
+msgstr "Vložená písma:"
 
 #: src/binaries/rcse/dialog/sheetproperties.ui:182
 #: src/binaries/rcse/dialog/sheetproperties.ui:193
@@ -1191,12 +1167,12 @@ msgstr "Hodnota"
 #: src/binaries/rcse/fieldmodel.cpp:65
 msgctxt "FieldModel|"
 msgid "Possible Values"
-msgstr ""
+msgstr "Možné hodnoty"
 
 #: src/binaries/rcse/fieldmodel.cpp:66
 msgctxt "FieldModel|"
 msgid "Formula"
-msgstr ""
+msgstr "Vzorec"
 
 #: src/binaries/rcse/fieldmodel.cpp:67
 msgctxt "FieldModel|"
@@ -1226,7 +1202,7 @@ msgstr "Výška"
 #: src/binaries/rcse/fieldmodel.cpp:72
 msgctxt "FieldModel|"
 msgid "Font Adaptation"
-msgstr ""
+msgstr "Přizpůsobení písma"
 
 #: src/binaries/rcse/fieldmodel.cpp:73
 msgctxt "FieldModel|"
@@ -1236,7 +1212,7 @@ msgstr "Písmo"
 #: src/binaries/rcse/fieldmodel.cpp:74
 msgctxt "FieldModel|"
 msgid "Text-align"
-msgstr ""
+msgstr "Zarovnání textu"
 
 #: src/binaries/rcse/fieldmodel.cpp:75
 msgctxt "FieldModel|"
@@ -1246,7 +1222,7 @@ msgstr "Barva textu"
 #: src/binaries/rcse/fieldmodel.cpp:76
 msgctxt "FieldModel|"
 msgid "Bg Color"
-msgstr ""
+msgstr "Barva pozadí"
 
 #: src/binaries/rcse/fieldmodel.cpp:77
 msgctxt "FieldModel|"
@@ -1266,109 +1242,109 @@ msgstr "Nástrojový tip"
 #: src/binaries/rcse/fieldmodel.cpp:81
 msgctxt "FieldModel|"
 msgid "TopRight"
-msgstr ""
+msgstr "Vpravo nahoře"
 
 #: src/binaries/rcse/fieldmodel.cpp:81
 msgctxt "FieldModel|"
 msgid "TopMiddle"
-msgstr ""
+msgstr "Nahoře uprostřed"
 
 #: src/binaries/rcse/fieldmodel.cpp:81
 msgctxt "FieldModel|"
 msgid "TopLeft"
-msgstr ""
+msgstr "Vlevo nahoře"
 
 #: src/binaries/rcse/fieldmodel.cpp:81
 msgctxt "FieldModel|"
 msgid "CenterRight"
-msgstr ""
+msgstr "Vpravo uprostřed"
 
 #: src/binaries/rcse/fieldmodel.cpp:81
 msgctxt "FieldModel|"
 msgid "CenterMiddle"
-msgstr ""
+msgstr "Uprostřed"
 
 #: src/binaries/rcse/fieldmodel.cpp:82
 msgctxt "FieldModel|"
 msgid "CenterLeft"
-msgstr ""
+msgstr "Vlevo uprostřed"
 
 #: src/binaries/rcse/fieldmodel.cpp:82
 msgctxt "FieldModel|"
 msgid "BottomRight"
-msgstr ""
+msgstr "Vpravo dole"
 
 #: src/binaries/rcse/fieldmodel.cpp:82
 msgctxt "FieldModel|"
 msgid "BottomMiddle"
-msgstr ""
+msgstr "Dole uprostřed"
 
 #: src/binaries/rcse/fieldmodel.cpp:82
 msgctxt "FieldModel|"
 msgid "BottomLeft"
-msgstr ""
+msgstr "Vlevo dole"
 
 #: src/binaries/rcse/itemeditor.cpp:65
 msgctxt "ItemEditor|"
 msgid "Fit the view"
-msgstr ""
+msgstr "Přizpůsobit pohled"
 
 #: src/binaries/rcse/itemeditor.cpp:68
 msgctxt "ItemEditor|"
 msgid "Lock item"
-msgstr ""
+msgstr "Uzamknout položku"
 
 #: src/binaries/rcse/itemeditor.cpp:70
 msgctxt "ItemEditor|"
 msgid "Align on Y"
-msgstr ""
+msgstr "Zarovnat podle osy Y"
 
 #: src/binaries/rcse/itemeditor.cpp:71
 msgctxt "ItemEditor|"
 msgid "Align on X"
-msgstr ""
+msgstr "Zarovnat podle osy X"
 
 #: src/binaries/rcse/itemeditor.cpp:72
 msgctxt "ItemEditor|"
 msgid "Same Width"
-msgstr ""
+msgstr "Stejná šířka"
 
 #: src/binaries/rcse/itemeditor.cpp:73
 msgctxt "ItemEditor|"
 msgid "Same Height"
-msgstr ""
+msgstr "Stejná výška"
 
 #: src/binaries/rcse/itemeditor.cpp:74
 msgctxt "ItemEditor|"
 msgid "Dupplicate"
-msgstr ""
+msgstr "Duplikát"
 
 #: src/binaries/rcse/itemeditor.cpp:75
 msgctxt "ItemEditor|"
 msgid "Vertical equidistribution"
-msgstr ""
+msgstr "Svislé rovnoměrné rozložení"
 
 #: src/binaries/rcse/itemeditor.cpp:76
 msgctxt "ItemEditor|"
 msgid "Horizontal equidistribution"
-msgstr ""
+msgstr "Vodorovné rovnoměrné rozložení"
 
 #: src/binaries/rcse/main.cpp:58 src/binaries/rcse/main.cpp:64
 #: src/binaries/rcse/main.cpp:86
 #, qt-format
 msgctxt "QObject|"
 msgid "Load of translation %1 file failed"
-msgstr ""
+msgstr "Načtení souboru překladu %1 se nezdařilo"
 
 #: src/binaries/rcse/main.cpp:73
 msgctxt "QObject|"
 msgid "define path to current <translation>"
-msgstr ""
+msgstr "zadejte cestu k aktuálnímu <překladu>"
 
 #: src/binaries/rcse/mainwindow.cpp:170
 msgctxt "rcse::MainWindow|"
 msgid "Log panel"
-msgstr ""
+msgstr "Panel záznamu"
 
 #: src/binaries/rcse/mainwindow.cpp:200
 msgctxt "rcse::MainWindow|"
@@ -1392,6 +1368,8 @@ msgid ""
 "The %1 donation page can be found online at:<br> <a href=\"https://liberapay."
 "com/Rolisteam/donate\">https://liberapay.com/Rolisteam/donate</a>"
 msgstr ""
+"Stránku pro darování %1 najdete na adrese: <br> <a href=\"https://liberapay."
+"com/Rolisteam/donate\">https://liberapay.com/Rolisteam/donate</a>"
 
 #: src/binaries/rcse/mainwindow.cpp:449
 msgctxt "rcse::MainWindow|"
@@ -1408,11 +1386,12 @@ msgstr "Nápověda"
 msgctxt "rcse::MainWindow|"
 msgid "Documentation of Rcse can be found online at:<br> <a href=\"%1\">%1</a>"
 msgstr ""
+"Dokumentaci k Rcse najdete online na adrese: <br> <a href=\"%1\">%1</a>"
 
 #: src/binaries/rcse/mainwindow.cpp:499
 msgctxt "rcse::MainWindow|"
 msgid "The charactersheet has unsaved changes."
-msgstr ""
+msgstr "V charakteristice postavy jsou neuložené změny."
 
 #: src/binaries/rcse/mainwindow.cpp:506
 #, qt-format
@@ -1423,17 +1402,17 @@ msgstr "Ukončit %1 "
 #: src/binaries/rcse/mainwindow.cpp:561
 msgctxt "rcse::MainWindow|"
 msgid "Image Generation"
-msgstr ""
+msgstr "Generování obrázku"
 
 #: src/binaries/rcse/mainwindow.cpp:561
 msgctxt "rcse::MainWindow|"
 msgid "Image generation in progress"
-msgstr ""
+msgstr "Probíhá generování obrázku"
 
 #: src/binaries/rcse/mainwindow.cpp:582 src/binaries/rcse/mainwindow.cpp:809
 msgctxt "rcse::MainWindow|"
 msgid "Open Background Image"
-msgstr ""
+msgstr "Otevřít obrázek pozadí"
 
 #: src/binaries/rcse/mainwindow.cpp:593
 msgctxt "rcse::MainWindow|"
@@ -1443,17 +1422,17 @@ msgstr "Otevřít obrázek"
 #: src/binaries/rcse/mainwindow.cpp:618 src/binaries/rcse/mainwindow.cpp:661
 msgctxt "rcse::MainWindow|"
 msgid "Save CharacterSheet"
-msgstr ""
+msgstr "Uložit charakteristiku postavy"
 
 #: src/binaries/rcse/mainwindow.cpp:619 src/binaries/rcse/mainwindow.cpp:662
 msgctxt "rcse::MainWindow|"
 msgid "Rolisteam CharacterSheet (*.rcs)"
-msgstr ""
+msgstr "Charakteristika postavy Rolisteam (*.rcs)"
 
 #: src/binaries/rcse/mainwindow.cpp:726
 msgctxt "rcse::MainWindow|"
 msgid "Do you want to erase current QML code?"
-msgstr ""
+msgstr "Chcete smazat aktuální kód v QML?"
 
 #: src/binaries/rcse/mainwindow.cpp:727
 msgctxt "rcse::MainWindow|"
@@ -1461,16 +1440,18 @@ msgid ""
 "Generate QML code will override any change you made in the QML.<br/>Do you "
 "really want to generate QML code?"
 msgstr ""
+"Generování kódu QML přepíše veškeré změny, které jste v souboru QML provedli."
+"<br/>Opravdu chcete vygenerovat kód QML?"
 
 #: src/binaries/rcse/mainwindow.cpp:792
 msgctxt "rcse::MainWindow|"
 msgid "Save CharacterSheet View"
-msgstr ""
+msgstr "Uložit zobrazení charakteristiky postavy"
 
 #: src/binaries/rcse/mainwindow.cpp:793
 msgctxt "rcse::MainWindow|"
 msgid "Rolisteam CharacterSheet View (*.qml)"
-msgstr ""
+msgstr "Zobrazení charakteristiky postavy Rolisteam (*.qml)"
 
 #: src/binaries/rcse/mainwindow.cpp:918
 msgctxt "rcse::MainWindow|"
@@ -1495,7 +1476,7 @@ msgstr "Odstranit obrázek"
 #: src/binaries/rcse/mainwindow.cpp:926
 msgctxt "rcse::MainWindow|"
 msgid "Reload image from file"
-msgstr ""
+msgstr "Znovu načíst obrázek ze souboru"
 
 #: src/binaries/rcse/mainwindow.cpp:935
 msgctxt "rcse::MainWindow|"
@@ -1505,37 +1486,37 @@ msgstr "Načíst obrázek"
 #: src/binaries/rcse/mainwindow.cpp:936
 msgctxt "rcse::MainWindow|"
 msgid "Supported Image Format (*.jpg *.png *.svg *.gif)"
-msgstr ""
+msgstr "Podporované formáty obrázků (*.jpg, *.png, *.svg, *.gif)"
 
 #: src/binaries/rcse/mainwindow.cpp:949
 msgctxt "rcse::MainWindow|"
 msgid "Add character"
-msgstr "Přidat znak"
+msgstr "Přidat postavu"
 
 #: src/binaries/rcse/mainwindow.cpp:950
 msgctxt "rcse::MainWindow|"
 msgid "Delete character"
-msgstr "Smazat znak"
+msgstr "Smazat postavu"
 
 #: src/binaries/rcse/mainwindow.cpp:952
 msgctxt "rcse::MainWindow|"
 msgid "Character's Name"
-msgstr ""
+msgstr "Jméno postavy"
 
 #: src/binaries/rcse/mainwindow.cpp:954
 msgctxt "rcse::MainWindow|"
 msgid "Apply on Selection"
-msgstr ""
+msgstr "Použít na výběr"
 
 #: src/binaries/rcse/mainwindow.cpp:955
 msgctxt "rcse::MainWindow|"
 msgid "Apply on all characters"
-msgstr ""
+msgstr "Použít na všechny postavy"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:14
 msgctxt "MainWindow|"
 msgid "Unknown[*] - Rolisteam Character Sheet Editor"
-msgstr ""
+msgstr "Neznámé[*] – Editor charakteristik postav Rolisteam"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:29
 msgctxt "MainWindow|"
@@ -1551,13 +1532,13 @@ msgstr "Položky"
 #: src/binaries/rcse/mainwindow_rcse.ui:870
 msgctxt "MainWindow|"
 msgid "TextInput"
-msgstr ""
+msgstr "Textový vstup"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:94
 #: src/binaries/rcse/mainwindow_rcse.ui:957
 msgctxt "MainWindow|"
 msgid "TextField"
-msgstr ""
+msgstr "Textové pole"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:132
 #: src/binaries/rcse/mainwindow_rcse.ui:969
@@ -1569,18 +1550,18 @@ msgstr "Zaškrtávací tlačítko"
 #: src/binaries/rcse/mainwindow_rcse.ui:981
 msgctxt "MainWindow|"
 msgid "TextArea"
-msgstr ""
+msgstr "Textová oblast"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:202
 #: src/binaries/rcse/mainwindow_rcse.ui:945
 msgctxt "MainWindow|"
 msgid "Dice Button"
-msgstr ""
+msgstr "Tlačítko kostky"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:234
 msgctxt "MainWindow|"
 msgid "Function btn"
-msgstr ""
+msgstr "Tlačítko funkce"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:263
 #: src/binaries/rcse/mainwindow_rcse.ui:1094
@@ -1598,7 +1579,7 @@ msgstr "Posuvník"
 #: src/binaries/rcse/mainwindow_rcse.ui:1238
 msgctxt "MainWindow|"
 msgid "Hidden Field"
-msgstr ""
+msgstr "Skryté pole"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:335
 #: src/binaries/rcse/mainwindow_rcse.ui:998
@@ -1619,7 +1600,7 @@ msgstr "..."
 #: src/binaries/rcse/mainwindow_rcse.ui:1130
 msgctxt "MainWindow|"
 msgid "WebView"
-msgstr ""
+msgstr "WebView"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:403
 #: src/binaries/rcse/mainwindow_rcse.ui:1142
@@ -1672,12 +1653,12 @@ msgstr "Pohled"
 #: src/binaries/rcse/mainwindow_rcse.ui:696
 msgctxt "MainWindow|"
 msgid "Characters"
-msgstr "Znaky"
+msgstr "Postavy"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:716
 msgctxt "MainWindow|"
 msgid "Stored Images"
-msgstr ""
+msgstr "Uložené obrázky"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:774
 msgctxt "MainWindow|"
@@ -1764,7 +1745,7 @@ msgstr "Exportovat do Rolisteamu"
 #: src/binaries/rcse/mainwindow_rcse.ui:904
 msgctxt "MainWindow|"
 msgid "Save View"
-msgstr " Uložit pohled"
+msgstr "Uložit pohled"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:909
 msgctxt "MainWindow|"
@@ -1774,7 +1755,7 @@ msgstr "Načíst pohled"
 #: src/binaries/rcse/mainwindow_rcse.ui:918
 msgctxt "MainWindow|"
 msgid "Generate Code and Sheet"
-msgstr ""
+msgstr "Generovat kód a charakteristiku"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:921
 msgctxt "MainWindow|"
@@ -1784,7 +1765,7 @@ msgstr "Ctrl+R"
 #: src/binaries/rcse/mainwindow_rcse.ui:930
 msgctxt "MainWindow|"
 msgid "Code To Sheet"
-msgstr ""
+msgstr "Kód do charakteristik"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:933
 #: src/binaries/widget/mainwindow.ui:460
@@ -1795,7 +1776,7 @@ msgstr "Ctrl+D"
 #: src/binaries/rcse/mainwindow_rcse.ui:986
 msgctxt "MainWindow|"
 msgid "Set image background…"
-msgstr "Nastavit obrázek na pozadí..."
+msgstr "Nastavit obrázek na pozadí…"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1007
 msgctxt "MainWindow|"
@@ -1805,7 +1786,7 @@ msgstr "O RCSE"
 #: src/binaries/rcse/mainwindow_rcse.ui:1017
 msgctxt "MainWindow|"
 msgid "Reset Ids"
-msgstr ""
+msgstr "Obnovit ID"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1022
 msgctxt "MainWindow|"
@@ -1827,12 +1808,12 @@ msgstr "Vlastnosti listu…"
 #: src/binaries/rcse/mainwindow_rcse.ui:1048
 msgctxt "MainWindow|"
 msgid "Function Button"
-msgstr ""
+msgstr "Tlačítko funkce"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1059
 msgctxt "MainWindow|"
 msgid "Hide/Show icon in Editor"
-msgstr ""
+msgstr "Skrýt/zobrazit ikonu v editoru"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1068
 msgctxt "MainWindow|"
@@ -1847,7 +1828,7 @@ msgstr "Smazat obrázek"
 #: src/binaries/rcse/mainwindow_rcse.ui:1082
 msgctxt "MainWindow|"
 msgid "Check Validity"
-msgstr ""
+msgstr "Zkontrolovat správnost"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1099
 #: src/binaries/widget/mainwindow.cpp:686
@@ -1865,7 +1846,7 @@ msgstr "&Vpřed"
 #: src/binaries/widget/mainwindow.ui:429 src/binaries/widget/mainwindow.ui:495
 msgctxt "MainWindow|"
 msgid "Support Rolisteam"
-msgstr ""
+msgstr "Podpořte Rolisteam"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1118
 msgctxt "MainWindow|"
@@ -1880,32 +1861,32 @@ msgstr "Nedávný soubor 1"
 #: src/binaries/rcse/mainwindow_rcse.ui:1206
 msgctxt "MainWindow|"
 msgid "Label field"
-msgstr ""
+msgstr "Pole popisku"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1209
 msgctxt "MainWindow|"
 msgid "Read-only Text"
-msgstr ""
+msgstr "Text pouze pro čtení"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1214
 msgctxt "MainWindow|"
 msgid "Import from PDF"
-msgstr ""
+msgstr "Importovat z PDF"
 
 #: src/binaries/rcse/mainwindow_rcse.ui:1241
 msgctxt "MainWindow|"
 msgid "Hidden Field (for intermediate calculations)"
-msgstr ""
+msgstr "Skryté pole (pro mezivýpočty)"
 
 #: src/binaries/rcse/preferences/preferencesdialog.cpp:36
 msgctxt "rcse::PreferencesDialog|"
 msgid "Directory to save QML file"
-msgstr ""
+msgstr "Adresář pro uložení souboru QML"
 
 #: src/binaries/rcse/preferences/preferencesdialog.cpp:37
 msgctxt "rcse::PreferencesDialog|"
 msgid "Place to save Generated files"
-msgstr ""
+msgstr "Umístění pro ukládání vygenerovaných souborů"
 
 #: src/binaries/rcse/preferences/preferencesdialog.ui:14
 msgctxt "PreferencesDialog|"
@@ -1915,17 +1896,17 @@ msgstr "Dialog"
 #: src/binaries/rcse/preferences/preferencesdialog.ui:20
 msgctxt "PreferencesDialog|"
 msgid "QML Generation"
-msgstr ""
+msgstr "Generování QML"
 
 #: src/binaries/rcse/preferences/preferencesdialog.ui:26
 msgctxt "PreferencesDialog|"
 msgid "Custom path"
-msgstr ""
+msgstr "Vlastní cesta"
 
 #: src/binaries/rcse/preferences/preferencesdialog.ui:35
 msgctxt "PreferencesDialog|"
 msgid "Generation Path"
-msgstr ""
+msgstr "Cesta pro generování"
 
 #: src/binaries/rcse/preferences/preferencesdialog.ui:52
 msgctxt "PreferencesDialog|"
@@ -1935,73 +1916,73 @@ msgstr "Vybrat"
 #: src/binaries/rcse/tablecanvasfield.cpp:61
 msgctxt "TableCanvasField|"
 msgid "TextInput"
-msgstr ""
+msgstr "Textový vstup"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:61
 msgctxt "TableCanvasField|"
 msgid "TextField"
-msgstr ""
+msgstr "Textové pole"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:61
 msgctxt "TableCanvasField|"
 msgid "TextArea"
-msgstr ""
+msgstr "Textová oblast"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:62
 msgctxt "TableCanvasField|"
 msgid "Select"
-msgstr ""
+msgstr "Vybrat"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:62
 msgctxt "TableCanvasField|"
 msgid "CheckBox"
-msgstr ""
+msgstr "Zaškrtávací tlačítko"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:62
 msgctxt "TableCanvasField|"
 msgid "Image"
-msgstr ""
+msgstr "Obrázek"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:63
 msgctxt "TableCanvasField|"
 msgid "Label"
-msgstr ""
+msgstr "Popisek"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:63
 msgctxt "TableCanvasField|"
 msgid "Dice Button"
-msgstr ""
+msgstr "Tlačítko kostky"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:63
 msgctxt "TableCanvasField|"
 msgid "Function Button"
-msgstr ""
+msgstr "Tlačítko funkce"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:64
 msgctxt "TableCanvasField|"
 msgid "Web page"
-msgstr ""
+msgstr "Webová stránka"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:64
 msgctxt "TableCanvasField|"
 msgid "Slider"
-msgstr ""
+msgstr "Posuvník"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:322
 msgctxt "TableCanvasField|"
 msgid "Select the column type"
-msgstr ""
+msgstr "Vyberte typ sloupce"
 
 #: src/binaries/rcse/tablecanvasfield.cpp:322
 msgctxt "TableCanvasField|"
 msgid "Type of Field:"
-msgstr ""
+msgstr "Typ pole:"
 
 #: src/binaries/rcse/undo/addcharactercommand.cpp:27
 #, qt-format
 msgctxt "QObject|"
 msgid "Add Character #%1"
-msgstr "Přidat znak #%1"
+msgstr "Přidat postavu #%1"
 
 #: src/binaries/rcse/undo/addfieldcommand.cpp:56
 #: src/libraries/core/src/undoCmd/addfieldcommand.cpp:47
@@ -2013,19 +1994,19 @@ msgstr "přepínač"
 #: src/libraries/core/src/undoCmd/addfieldcommand.cpp:51
 msgctxt "QObject|"
 msgid "TextInput"
-msgstr ""
+msgstr "Textový vstup"
 
 #: src/binaries/rcse/undo/addfieldcommand.cpp:64
 #: src/libraries/core/src/undoCmd/addfieldcommand.cpp:55
 msgctxt "QObject|"
 msgid "TextArea"
-msgstr ""
+msgstr "Textová oblast"
 
 #: src/binaries/rcse/undo/addfieldcommand.cpp:68
 #: src/libraries/core/src/undoCmd/addfieldcommand.cpp:59
 msgctxt "QObject|"
 msgid "TextField"
-msgstr ""
+msgstr "Textové pole"
 
 #: src/binaries/rcse/undo/addfieldcommand.cpp:73
 #: src/libraries/core/src/undoCmd/addfieldcommand.cpp:64
@@ -2056,7 +2037,7 @@ msgstr "Skryté"
 #: src/binaries/rcse/undo/addfieldcommand.cpp:93
 msgctxt "QObject|"
 msgid "LabelField"
-msgstr ""
+msgstr "Pole popisku"
 
 #: src/binaries/rcse/undo/addfieldcommand.cpp:97
 #: src/libraries/core/src/undoCmd/addfieldcommand.cpp:73
@@ -2068,7 +2049,7 @@ msgstr "funkce"
 #: src/libraries/core/src/undoCmd/addfieldcommand.cpp:78
 msgctxt "QObject|"
 msgid "Dice Button"
-msgstr ""
+msgstr "Tlačítko kostky"
 
 #: src/binaries/rcse/undo/addfieldcommand.cpp:106
 msgctxt "QObject|"
@@ -2078,12 +2059,12 @@ msgstr "Webová stránka"
 #: src/binaries/rcse/undo/addfieldcommand.cpp:110
 msgctxt "QObject|"
 msgid "Next Page Button"
-msgstr ""
+msgstr "Tlačítko další stránky"
 
 #: src/binaries/rcse/undo/addfieldcommand.cpp:114
 msgctxt "QObject|"
 msgid "Previous Page Button"
-msgstr ""
+msgstr "Tlačítko předchozí stránky"
 
 #: src/binaries/rcse/undo/addfieldcommand.cpp:120
 #: src/libraries/core/src/undoCmd/addfieldcommand.cpp:84
@@ -2108,14 +2089,16 @@ msgstr "Přidat stranu #%1"
 #, qt-format
 msgctxt "QObject|"
 msgid "Delete Character #%1"
-msgstr ""
+msgstr "Smazat postavu #%1"
 
 #: src/binaries/rcse/undo/deletefieldcommand.cpp:45
 #, qt-format
 msgctxt "QObject|"
 msgid "Delete %n Field(s)"
 msgid_plural "Delete %n Field(s)"
-msgstr[0] ""
+msgstr[0] "Smazat %n pole"
+msgstr[1] "Smazat %n pole"
+msgstr[2] "Smazat %n polí"
 
 #: src/binaries/rcse/undo/deletepagecommand.cpp:37
 #, qt-format
@@ -2128,19 +2111,21 @@ msgstr "Smazat stránku #%1"
 msgctxt "QObject|"
 msgid "Move %n Field(s)"
 msgid_plural "Move %n Field(s)"
-msgstr[0] ""
+msgstr[0] "Přesunout %n pole"
+msgstr[1] "Přesunout %n pole"
+msgstr[2] "Přesunout %n polí"
 
 #: src/binaries/rcse/undo/setbackgroundimage.cpp:51
 #, qt-format
 msgctxt "QObject|"
 msgid "Set background on Page #%1"
-msgstr ""
+msgstr "Nastavit pozadí na stránce #%1"
 
 #: src/binaries/rcse/undo/setbackgroundimage.cpp:53
 #, qt-format
 msgctxt "QObject|"
 msgid "Add Page #%1 and Set background on it"
-msgstr ""
+msgstr "Přidat stránku #%1 a nastavit na ní pozadí"
 
 #: src/binaries/rcse/undo/setfieldproperties.cpp:34
 #, qt-format
@@ -2152,7 +2137,7 @@ msgstr "Nastavit vlastnost %1"
 #, qt-format
 msgctxt "QObject|"
 msgid "Set property on all characters: %1"
-msgstr ""
+msgstr "Nastavit vlastnost pro všechny postavy: %1"
 
 #: src/binaries/rcse/widgets/codeedit.ui:14
 msgctxt "CodeEdit|"
@@ -2162,7 +2147,7 @@ msgstr "Dialog"
 #: src/binaries/rcse/widgets/fieldview.cpp:26
 msgctxt "FieldView|"
 msgid "Lock up Item"
-msgstr ""
+msgstr "Uzamknout položku"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:27
 msgctxt "FieldView|"
@@ -2172,47 +2157,47 @@ msgstr "Smazat položku"
 #: src/binaries/rcse/widgets/fieldview.cpp:28
 msgctxt "FieldView|"
 msgid "Apply on Selection"
-msgstr ""
+msgstr "Použít na výběr"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:29
 msgctxt "FieldView|"
 msgid "Apply on all lines"
-msgstr ""
+msgstr "Použít na všechny řádky"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:30
 msgctxt "FieldView|"
 msgid "Open filler assistant"
-msgstr ""
+msgstr "Otevřít asistenta vyplnění"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:31
 msgctxt "FieldView|"
 msgid "Define Field Code"
-msgstr ""
+msgstr "Definovat kód pole"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:32
 msgctxt "FieldView|"
 msgid "Reset Field Code"
-msgstr ""
+msgstr "Obnovit kód pole"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:36
 msgctxt "FieldView|"
 msgid "Position columns"
-msgstr ""
+msgstr "Pozice sloupců"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:49
 msgctxt "FieldView|"
 msgid "Aesthetic columns"
-msgstr ""
+msgstr "Estetika sloupců"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:63
 msgctxt "FieldView|"
 msgid "Value columns"
-msgstr ""
+msgstr "Hodnota sloupců"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:74
 msgctxt "FieldView|"
 msgid "Id columns"
-msgstr ""
+msgstr "ID sloupců"
 
 #: src/binaries/rcse/widgets/fieldview.cpp:83
 msgctxt "FieldView|"
@@ -2232,110 +2217,110 @@ msgstr "Zobrazit / Skrýt"
 #: src/binaries/rcse/widgets/fieldview.cpp:357
 msgctxt "FieldView|"
 msgid "Get Color"
-msgstr ""
+msgstr "Získat barvu"
 
 #: src/binaries/server/main.cpp:97
 msgctxt "QObject|"
 msgid "Set the path to configuration file [mandatory]"
-msgstr ""
+msgstr "Nastavit cestu ke konfiguračnímu souboru [povinné]"
 
 #: src/binaries/server/main.cpp:100
 msgctxt "QObject|"
 msgid "Print a default configuration file into Standard output"
-msgstr ""
+msgstr "Vypsat výchozí soubor nastavení na standardní výstup"
 
 #: src/binaries/server/main.cpp:103
 msgctxt "QObject|"
 msgid "Ask for password and return its hash key."
-msgstr ""
+msgstr "Vyžádat si heslo a vrátit jeho hash."
 
 #: src/binaries/widget/mainwindow.cpp:470
 msgctxt "MainWindow|"
 msgid "SidePanels"
-msgstr ""
+msgstr "Postranní panely"
 
 #: src/binaries/widget/mainwindow.cpp:475
 msgctxt "MainWindow|"
 msgid "Side Panels"
-msgstr ""
+msgstr "Postranní panely"
 
 #: src/binaries/widget/mainwindow.cpp:485
 msgctxt "MainWindow|"
 msgid "List of Players"
-msgstr ""
+msgstr "Seznam hráčů"
 
 #: src/binaries/widget/mainwindow.cpp:486
 msgctxt "MainWindow|"
 msgid "All campaign documents"
-msgstr ""
+msgstr "Všechny dokumenty ke kampani"
 
 #: src/binaries/widget/mainwindow.cpp:487
 msgctxt "MainWindow|"
 msgid "List of antagonists"
-msgstr ""
+msgstr "Seznam protivníků"
 
 #: src/binaries/widget/mainwindow.cpp:488
 msgctxt "MainWindow|"
 msgid "Music Player"
-msgstr ""
+msgstr "Přehrávač hudby"
 
 #: src/binaries/widget/mainwindow.cpp:489
 msgctxt "MainWindow|"
 msgid "Server Panel"
-msgstr ""
+msgstr "Panel serveru"
 
 #: src/binaries/widget/mainwindow.cpp:490
 msgctxt "MainWindow|"
 msgid "Notification Zone"
-msgstr ""
+msgstr "Oznamovací zóna"
 
 #: src/binaries/widget/mainwindow.cpp:505
 msgctxt "MainWindow|"
 msgid "GM Tools"
-msgstr ""
+msgstr "Nástroje GM"
 
 #: src/binaries/widget/mainwindow.cpp:546
 msgctxt "MainWindow|"
 msgid "Define document's name"
-msgstr ""
+msgstr "Zadejte název dokumentu"
 
 #: src/binaries/widget/mainwindow.cpp:546
 msgctxt "MainWindow|"
 msgid "Name:"
-msgstr ""
+msgstr "Název:"
 
 #: src/binaries/widget/mainwindow.cpp:566
 msgctxt "MainWindow|"
 msgid "Open Webpage"
-msgstr ""
+msgstr "Otevřít webovou stránku"
 
 #: src/binaries/widget/mainwindow.cpp:566
 msgctxt "MainWindow|"
 msgid "Webpage url:"
-msgstr ""
+msgstr "URL webové stránky:"
 
 #: src/binaries/widget/mainwindow.cpp:574
 msgctxt "MainWindow|"
 msgid "Open Map"
-msgstr ""
+msgstr "Otevřít mapu"
 
 #: src/binaries/widget/mainwindow.cpp:574
 msgctxt "MainWindow|"
 msgid "Map:"
-msgstr ""
+msgstr "Mapa:"
 
 #: src/binaries/widget/mainwindow.cpp:588
 #: src/binaries/widget/mainwindow.cpp:627
 #: src/binaries/widget/mainwindow.cpp:857 src/binaries/widget/mainwindow.ui:284
 msgctxt "MainWindow|"
 msgid "Open Campaign"
-msgstr ""
+msgstr "Otevřít kampaň"
 
 #: src/binaries/widget/mainwindow.cpp:737
 #, qt-format
 msgctxt "MainWindow|"
 msgid "Documentation of %1 can be found online at:<br> <a href=\"%2\">%2</a>"
-msgstr ""
+msgstr "Dokumentaci k %1 najdete online na adrese: <br> <a href=\"%2\">%2</a>"
 
 #: src/binaries/widget/mainwindow.cpp:772
 msgctxt "MainWindow|"
@@ -2346,7 +2331,7 @@ msgstr "Podpora"
 #, qt-format
 msgctxt "MainWindow|"
 msgid "The %1 donation page can be found online at :<br> <a href=\"%2\">%2</a>"
-msgstr ""
+msgstr "Stránku pro darování %1 najdete na adrese: <br> <a href=\"%2\">%2</a>"
 
 #: src/binaries/widget/mainwindow.cpp:837
 #, qt-format
@@ -2355,11 +2340,13 @@ msgid ""
 "Do you want to save the campaign?\n"
 "Last save: %1 min(s) ago"
 msgstr ""
+"Chcete kampaň uložit?\n"
+"Poslední uložení: před %1 minutou(minutami)"
 
 #: src/binaries/widget/mainwindow.cpp:839
 msgctxt "MainWindow|"
 msgid "Do you really want to quit Rolisteam?"
-msgstr ""
+msgstr "Opravdu chcete ukončit Rolisteam?"
 
 #: src/binaries/widget/mainwindow.cpp:845
 #, qt-format
@@ -2370,7 +2357,7 @@ msgstr "Ukončit %1 "
 #: src/binaries/widget/mainwindow.cpp:925
 msgctxt "MainWindow|"
 msgid "Update Notification"
-msgstr ""
+msgstr "Oznámení o aktualizaci"
 
 #: src/binaries/widget/mainwindow.cpp:926
 #, qt-format
@@ -2379,69 +2366,72 @@ msgid ""
 "The %1 version has been released. Please, visit the <a href=\"https://"
 "rolisteam.org/02_download/\">Download page</a> to get the latest version."
 msgstr ""
+"Byla vydána verze %1. Nejnovější verzi si můžete stáhnout na stránce <a href="
+"\"https://rolisteam.org/02_download/\">Stahování</a>."
 
 #: src/binaries/widget/mainwindow.cpp:934
 #, qt-format
 msgctxt "MainWindow|"
 msgid "%1 just joins the game."
-msgstr ""
+msgstr "%1 právě vstoupil do hry."
 
 #: src/binaries/widget/mainwindow.cpp:938
 #, qt-format
 msgctxt "MainWindow|"
 msgid "%1 has not the right version: %2."
-msgstr ""
+msgstr "%1 nemá správnou verzi: %2."
 
 #: src/binaries/widget/mainwindow.cpp:944
 #, qt-format
 msgctxt "MainWindow|"
 msgid "%1 just leaves the game."
-msgstr ""
+msgstr "%1 právě opustil hru."
 
 #: src/binaries/widget/mainwindow.cpp:1025
 msgctxt "MainWindow|"
 msgid "Set rolisteam to use <port> for the connection"
-msgstr ""
+msgstr "Nastavit rolisteam tak, aby pro připojení používal <port>"
 
 #: src/binaries/widget/mainwindow.cpp:1027
 msgctxt "MainWindow|"
 msgid "Set rolisteam to connect to <server>."
-msgstr ""
+msgstr "Nastavte rolisteam tak, aby se připojil k <serveru>."
 
 #: src/binaries/widget/mainwindow.cpp:1029
 msgctxt "MainWindow|"
 msgid "Define the <role>: gm or pc"
-msgstr ""
+msgstr "Definujte <role>: gm nebo pc"
 
 #: src/binaries/widget/mainwindow.cpp:1031
 msgctxt "MainWindow|"
 msgid "Erase the settings and use the default parameters"
-msgstr ""
+msgstr "Vymazat nastavení a použít výchozí parametry"
 
 #: src/binaries/widget/mainwindow.cpp:1032
 msgctxt "MainWindow|"
 msgid "Define the <username>"
-msgstr ""
+msgstr "Zadejte <uživatelské jméno>"
 
 #: src/binaries/widget/mainwindow.cpp:1034
 msgctxt "MainWindow|"
 msgid "Define the <websocketport> useful for auto UI testing"
 msgstr ""
+"Zadejte <websocketport> pro automatické testování uživatelského rozhraní"
 
 #: src/binaries/widget/mainwindow.cpp:1035
 msgctxt "MainWindow|"
 msgid "Remove limit to PDF file size"
-msgstr ""
+msgstr "Odstranit omezení velikosti souboru PDF"
 
 #: src/binaries/widget/mainwindow.cpp:1037
 msgctxt "QObject|"
 msgid "path to the translation file: <translationfile>"
-msgstr ""
+msgstr "cesta k překladovému souboru: <translationfile>"
 
 #: src/binaries/widget/mainwindow.cpp:1038
 msgctxt "QObject|"
 msgid "Define URL to connect to server: <url>"
-msgstr ""
+msgstr "Zadejte adresu URL pro připojení k serveru: <url>"
 
 #: src/binaries/widget/mainwindow.cpp:1146
 #, qt-format
@@ -2452,12 +2442,12 @@ msgstr "Otevřít %1"
 #: src/binaries/widget/mainwindow.cpp:1249
 msgctxt "MainWindow|"
 msgid "Connected"
-msgstr "Připojen"
+msgstr "Připojeno"
 
 #: src/binaries/widget/mainwindow.cpp:1249
 msgctxt "MainWindow|"
 msgid "Not Connected"
-msgstr "Nepřipojen"
+msgstr "Nepřipojeno"
 
 #: src/binaries/widget/mainwindow.cpp:1250
 msgctxt "MainWindow|"
@@ -2507,7 +2497,7 @@ msgstr "&Otevřít"
 #: src/binaries/widget/mainwindow.ui:67
 msgctxt "MainWindow|"
 msgid "&Panels"
-msgstr ""
+msgstr "&Panely"
 
 #: src/binaries/widget/mainwindow.ui:71
 msgctxt "MainWindow|"
@@ -2532,7 +2522,7 @@ msgstr "&Upravit"
 #: src/binaries/widget/mainwindow.ui:115
 msgctxt "MainWindow|"
 msgid "&Campaign"
-msgstr ""
+msgstr "&Kampaň"
 
 #: src/binaries/widget/mainwindow.ui:130
 msgctxt "MainWindow|"
@@ -2542,7 +2532,7 @@ msgstr "&Historie"
 #: src/binaries/widget/mainwindow.ui:147
 msgctxt "MainWindow|"
 msgid "toolBar"
-msgstr ""
+msgstr "panel nástrojů"
 
 #: src/binaries/widget/mainwindow.ui:167
 msgctxt "MainWindow|"
@@ -2592,17 +2582,17 @@ msgstr "Alt+T"
 #: src/binaries/widget/mainwindow.ui:224
 msgctxt "MainWindow|"
 msgid "Disconnection…"
-msgstr ""
+msgstr "Odpojení…"
 
 #: src/binaries/widget/mainwindow.ui:229
 msgctxt "MainWindow|"
 msgid "Rolisteam Help"
-msgstr ""
+msgstr "Nápověda k Rolisteam"
 
 #: src/binaries/widget/mainwindow.ui:232
 msgctxt "MainWindow|"
 msgid "online documentation"
-msgstr "Online dokumentace"
+msgstr "online dokumentace"
 
 #: src/binaries/widget/mainwindow.ui:235
 msgctxt "MainWindow|"
@@ -2642,7 +2632,7 @@ msgstr "Ctrl+E"
 #: src/binaries/widget/mainwindow.ui:295
 msgctxt "MainWindow|"
 msgid "Online Picture"
-msgstr ""
+msgstr "Online obrázek"
 
 #: src/binaries/widget/mainwindow.ui:298
 msgctxt "MainWindow|"
@@ -2657,7 +2647,7 @@ msgstr "Seznam postav"
 #: src/binaries/widget/mainwindow.ui:320
 msgctxt "MainWindow|"
 msgid "ToolBar"
-msgstr ""
+msgstr "Panel nástrojů"
 
 #: src/binaries/widget/mainwindow.ui:323
 msgctxt "MainWindow|"
@@ -2682,7 +2672,7 @@ msgstr "Ctrl+Shift+M"
 #: src/binaries/widget/mainwindow.ui:355
 msgctxt "MainWindow|"
 msgid "Show Health State"
-msgstr ""
+msgstr "Zobrazit zdravotní stav"
 
 #: src/binaries/widget/mainwindow.ui:358
 msgctxt "MainWindow|"
@@ -2692,12 +2682,12 @@ msgstr "F6"
 #: src/binaries/widget/mainwindow.ui:363
 msgctxt "MainWindow|"
 msgid "Change Profile…"
-msgstr "Změnit profil..."
+msgstr "Změnit profil…"
 
 #: src/binaries/widget/mainwindow.ui:372
 msgctxt "MainWindow|"
 msgid "Character Sheet"
-msgstr ""
+msgstr "Charakteristika postavy"
 
 #: src/binaries/widget/mainwindow.ui:375
 msgctxt "MainWindow|"
@@ -2707,7 +2697,7 @@ msgstr "Ctrl+U"
 #: src/binaries/widget/mainwindow.ui:383
 msgctxt "MainWindow|"
 msgid "Save Campaign"
-msgstr ""
+msgstr "Uložit kampaň"
 
 #: src/binaries/widget/mainwindow.ui:394
 msgctxt "MainWindow|"
@@ -2737,7 +2727,7 @@ msgstr "Ctrl+Shift+K"
 #: src/binaries/widget/mainwindow.ui:434
 msgctxt "MainWindow|"
 msgid "Shortcut Viewer…"
-msgstr ""
+msgstr "Prohlížeč zkratek…"
 
 #: src/binaries/widget/mainwindow.ui:437
 msgctxt "MainWindow|"
@@ -2762,7 +2752,7 @@ msgstr "Soubor PDF"
 #: src/binaries/widget/mainwindow.ui:465
 msgctxt "MainWindow|"
 msgid "Copy Connection Link…"
-msgstr ""
+msgstr "Kopírovat odkaz k připojení…"
 
 #: src/binaries/widget/mainwindow.ui:473
 msgctxt "MainWindow|"
@@ -2777,17 +2767,17 @@ msgstr "Ctrl+W"
 #: src/binaries/widget/mainwindow.ui:481
 msgctxt "MainWindow|"
 msgid "Password Generator"
-msgstr "Editor hesla:"
+msgstr "Editor hesla"
 
 #: src/binaries/widget/mainwindow.ui:486
 msgctxt "MainWindow|"
 msgid "Current Media as…"
-msgstr ""
+msgstr "Současná média jako…"
 
 #: src/binaries/widget/mainwindow.ui:503
 msgctxt "MainWindow|"
 msgid "Media title in toolbar"
-msgstr ""
+msgstr "Název média na panelu nástrojů"
 
 #: src/binaries/widget/mainwindow.ui:512 src/binaries/widget/mainwindow.ui:524
 msgctxt "MainWindow|"
@@ -2802,12 +2792,12 @@ msgstr "Ctrl+Shift+O"
 #: src/binaries/widget/mainwindow.ui:539
 msgctxt "MainWindow|"
 msgid "Instant messaging"
-msgstr ""
+msgstr "Instant Messaging"
 
 #: src/binaries/widget/mainwindow.ui:542
 msgctxt "MainWindow|"
 msgid "Instant Messaging Window"
-msgstr ""
+msgstr "Okno Instant Messaging"
 
 #: src/binaries/widget/mainwindow.ui:545
 msgctxt "MainWindow|"
@@ -2842,12 +2832,12 @@ msgstr "Vlastnosti"
 #: src/binaries/widget/mainwindow.ui:583
 msgctxt "MainWindow|"
 msgid "Dice Alias"
-msgstr ""
+msgstr "Alias kostky"
 
 #: src/binaries/widget/mainwindow.ui:588
 msgctxt "MainWindow|"
 msgid "Character States"
-msgstr ""
+msgstr "Stavy postav"
 
 #: src/binaries/widget/mainwindow.ui:593
 msgctxt "MainWindow|"
@@ -2862,12 +2852,12 @@ msgstr "Motiv"
 #: src/binaries/widget/mainwindow.ui:603
 msgctxt "MainWindow|"
 msgid "New Campaign"
-msgstr ""
+msgstr "Nová kampaň"
 
 #: src/binaries/widget/mainwindow.ui:608
 msgctxt "MainWindow|"
 msgid "Save Campaign As…"
-msgstr ""
+msgstr "Uložit kampaň jako…"
 
 #: src/binaries/widget/mainwindow.ui:613
 msgctxt "MainWindow|"
@@ -2877,7 +2867,7 @@ msgstr "Nehratelná postava"
 #: src/binaries/widget/mainwindow.ui:618
 msgctxt "MainWindow|"
 msgid "Manage…"
-msgstr ""
+msgstr "Spravovat…"
 
 #: src/binaries/widget/mainwindow.ui:623
 msgctxt "MainWindow|"
@@ -2887,17 +2877,17 @@ msgstr "Odstranit…"
 #: src/binaries/widget/mainwindow.ui:628
 msgctxt "MainWindow|"
 msgid "Clean"
-msgstr "Vyčistit"
+msgstr "Vymazat"
 
 #: src/binaries/widget/mainwindow.ui:636
 msgctxt "MainWindow|"
 msgid "Import from another campaign…"
-msgstr ""
+msgstr "Importovat z jiné kampaně…"
 
 #: src/binaries/widget/mainwindow.ui:648
 msgctxt "MainWindow|"
 msgid "Dice3D"
-msgstr ""
+msgstr "3D kostka"
 
 #: src/libraries/charactersheet/qml/Rolisteam/ContextualMenu.qml:14
 msgctxt "ContextualMenu|"
@@ -2912,12 +2902,12 @@ msgstr "Předchozí strana"
 #: src/libraries/charactersheet/qml/Rolisteam/ContextualMenu.qml:29
 msgctxt "ContextualMenu|"
 msgid "Adapt Width to Window"
-msgstr ""
+msgstr "Přizpůsobit šířku oknu"
 
 #: src/libraries/charactersheet/qml/Rolisteam/ContextualMenu.qml:37
 msgctxt "ContextualMenu|"
 msgid "Zoom Min"
-msgstr ""
+msgstr "Minimální přiblížení"
 
 #: src/libraries/charactersheet/qml/Rolisteam/ContextualMenu.qml:45
 msgctxt "ContextualMenu|"
@@ -2927,52 +2917,52 @@ msgstr "Původní přiblížení"
 #: src/libraries/charactersheet/qml/Rolisteam/ContextualMenu.qml:51
 msgctxt "ContextualMenu|"
 msgid "Zoom Max"
-msgstr ""
+msgstr "Maximální přiblížení"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:13
 msgctxt "example|"
 msgid "Nom"
-msgstr ""
+msgstr "Jméno"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:22
 msgctxt "example|"
 msgid "Prenom"
-msgstr ""
+msgstr "Křestní jméno"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:29
 msgctxt "example|"
 msgid "Couleur des yeux"
-msgstr ""
+msgstr "Barva očí"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:36
 msgctxt "example|"
 msgid "Corpulence"
-msgstr ""
+msgstr "Postava"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:45
 msgctxt "example|"
 msgid "Courage"
-msgstr ""
+msgstr "Odvaha"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:48
 msgctxt "example|"
 msgid "Malice"
-msgstr ""
+msgstr "Zlomyslnost"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:51
 msgctxt "example|"
 msgid "Mignon"
-msgstr ""
+msgstr "Roztomilost"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:54
 msgctxt "example|"
 msgid "Colère"
-msgstr ""
+msgstr "Hněv"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:66
 msgctxt "example|"
 msgid "Syndrôme"
-msgstr ""
+msgstr "Syndrom"
 
 #: src/libraries/charactersheet/qml/Rolisteam/example.qml:71
 #, qt-format
@@ -3010,17 +3000,17 @@ msgstr "Odstranit poslední řádek"
 #: src/libraries/charactersheet/qml/Rolisteam/Tablev1.qml:27
 msgctxt "Tablev1|"
 msgid "Add line"
-msgstr ""
+msgstr "Přidat řádek"
 
 #: src/libraries/charactersheet/qml/Rolisteam/Tablev1.qml:31
 msgctxt "Tablev1|"
 msgid "Remove current Line"
-msgstr ""
+msgstr "Odstranit současný řádek"
 
 #: src/libraries/charactersheet/qml/Rolisteam/Tablev1.qml:37
 msgctxt "Tablev1|"
 msgid "Remove Last line"
-msgstr ""
+msgstr "Odstranit poslední řádek"
 
 #: src/libraries/charactersheet/src/charactersheet/charactersheetmodel.cpp:607
 msgctxt "CharacterSheetModel|"
@@ -3031,13 +3021,13 @@ msgstr "Název pole"
 #, qt-format
 msgctxt "CharacterSheetModel|"
 msgid "Empty Section %1"
-msgstr ""
+msgstr "Prázdná sekce %1"
 
 #: src/libraries/charactersheet/src/charactersheet/charactersheetmodel.cpp:652
 #, qt-format
 msgctxt "CharacterSheetModel|"
 msgid "Section_%1"
-msgstr ""
+msgstr "Sekce_%1"
 
 #: src/libraries/charactersheet/src/charactersheet/imagemodel.cpp:15
 msgctxt "ImageModel|"
@@ -3052,67 +3042,67 @@ msgstr "Název souboru"
 #: src/libraries/charactersheet/src/charactersheet/imagemodel.cpp:15
 msgctxt "ImageModel|"
 msgid "Is Background"
-msgstr ""
+msgstr "Je pozadí"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:87
 msgctxt "QObject|"
 msgid "abs: too many arguments"
-msgstr ""
+msgstr "abs: příliš mnoho argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:91
 msgctxt "QObject|"
 msgid "abs: too few arguments"
-msgstr ""
+msgstr "abs: příliš málo argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:109
 msgctxt "QObject|"
 msgid "ceil: too many arguments"
-msgstr ""
+msgstr "ceil: příliš mnoho argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:113
 msgctxt "QObject|"
 msgid "ceil: too few arguments"
-msgstr ""
+msgstr "ceil: příliš málo argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:130
 msgctxt "QObject|"
 msgid "floor: too many arguments"
-msgstr ""
+msgstr "floor: příliš mnoho argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:134
 msgctxt "QObject|"
 msgid "floor: too few arguments"
-msgstr ""
+msgstr "floor: příliš málo argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:151
 msgctxt "QObject|"
 msgid "concatenate: too few arguments"
-msgstr ""
+msgstr "concatenate: příliš málo argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:174
 msgctxt "QObject|"
 msgid "min: too few arguments"
-msgstr ""
+msgstr "min: příliš málo argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:203
 msgctxt "QObject|"
 msgid "max: too few arguments"
-msgstr ""
+msgstr "max: příliš málo argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/operator.cpp:232
 msgctxt "QObject|"
 msgid "avg: too few arguments"
-msgstr ""
+msgstr "avg: příliš málo argumentů"
 
 #: src/libraries/charactersheet/src/formula/nodes/scalaroperatorfnode.cpp:74
 msgctxt "QObject|"
 msgid "Error: division by Zero"
-msgstr ""
+msgstr "Chyba: dělení nulou"
 
 #: src/libraries/common/widgets/logpanel.cpp:87
 msgctxt "LogPanel|"
 msgid "Saving logs"
-msgstr ""
+msgstr "Ukládání záznamů"
 
 #: src/libraries/common/widgets/logpanel.cpp:87
 #, qt-format
@@ -3163,12 +3153,12 @@ msgstr "Uložit"
 #: src/libraries/common/widgets/logpanel.ui:116
 msgctxt "LogPanel|"
 msgid "Provide this file to Rolisteam developers"
-msgstr ""
+msgstr "Tento soubor předložte vývojářům Rolisteam"
 
 #: src/libraries/core/src/controller/contentcontroller.cpp:431
 msgctxt "ContentController|"
 msgid "Copied Image"
-msgstr ""
+msgstr "Zkopírovaný obrázek"
 
 #: src/libraries/core/src/controller/instantmessagingcontroller.cpp:140
 msgctxt "InstantMessagingController|"
@@ -3179,7 +3169,7 @@ msgstr "Globální"
 #, qt-format
 msgctxt "CharacterItemController|"
 msgid "%1 # Action %2"
-msgstr ""
+msgstr "%1 # Činnost %2"
 
 #: src/libraries/core/src/controller/item_controllers/textcontroller.cpp:58
 msgctxt "TextController|"
@@ -3189,33 +3179,33 @@ msgstr "Text"
 #: src/libraries/core/src/controller/networkcontroller.cpp:132
 msgctxt "NetworkController|"
 msgid "[Upnp] Successful mapping port: "
-msgstr ""
+msgstr "[UPnP] Úspěšné přiřazení portu:"
 
 #: src/libraries/core/src/controller/networkcontroller.cpp:200
 msgctxt "NetworkController|"
 msgid "[Upnp] No ip address has been found."
-msgstr ""
+msgstr "[UPnP] Nebyla nalezena žádná IP adresa."
 
 #: src/libraries/core/src/controller/networkcontroller.cpp:306
 msgctxt "NetworkController|"
 msgid "server thread has been closed"
-msgstr ""
+msgstr "vlákno serveru bylo uzavřeno"
 
 #: src/libraries/core/src/controller/networkcontroller.cpp:317
 msgctxt "NetworkController|"
 msgid "Server is off"
-msgstr ""
+msgstr "Server je vypnutý"
 
 #: src/libraries/core/src/controller/networkcontroller.cpp:321
 msgctxt "NetworkController|"
 msgid "server is on"
-msgstr ""
+msgstr "server je zapnutý"
 
 #: src/libraries/core/src/controller/networkcontroller.cpp:332
 #, qt-format
 msgctxt "NetworkController|"
 msgid "IP Address changed (v4): %1"
-msgstr ""
+msgstr "Změna IP adresy (v4): %1"
 
 #: src/libraries/core/src/controller/preferencescontroller.cpp:48
 msgctxt "ThemeModel|"
@@ -3230,7 +3220,7 @@ msgstr "tmavěoranžová"
 #: src/libraries/core/src/controller/preferencescontroller.cpp:76
 msgctxt "ThemeModel|"
 msgid "darkfusion"
-msgstr ""
+msgstr "temnáfúze"
 
 #: src/libraries/core/src/controller/preferencescontroller.cpp:318
 msgctxt "PreferencesController|"
@@ -3247,7 +3237,7 @@ msgstr "Neznámý"
 #: src/libraries/rwidgets/mediacontainers/vmapframe.cpp:58
 msgctxt "QObject|"
 msgid "Character"
-msgstr "Znak"
+msgstr "Postava"
 
 #: src/libraries/core/src/controller/view_controller/vectorialmapcontroller.cpp:279
 #: src/libraries/rwidgets/mediacontainers/vmapframe.cpp:56
@@ -3265,7 +3255,7 @@ msgstr "Objekt"
 #: src/libraries/rwidgets/mediacontainers/vmapframe.cpp:59
 msgctxt "QObject|"
 msgid "GameMaster"
-msgstr ""
+msgstr "GameMaster"
 
 #: src/libraries/core/src/data/campaign.cpp:56
 msgctxt "Campaign|"
@@ -3291,19 +3281,19 @@ msgstr "Komentář"
 #, qt-format
 msgctxt "CampaignManager|"
 msgid "Impossible to create campaign template at %1"
-msgstr ""
+msgstr "Nelze vytvořit šablonu kampaně v %1"
 
 #: src/libraries/core/src/data/campaignmanager.cpp:145
 #, qt-format
 msgctxt "CampaignManager|"
 msgid "Campaign Template creation failed on this location: %1"
-msgstr ""
+msgstr "Vytvoření šablony kampaně se v tomto umístění nezdařilo: %1"
 
 #: src/libraries/core/src/data/chatroom.cpp:162
 #: src/libraries/core/src/data/chatroom.cpp:171
 msgctxt "ChatRoom|"
 msgid "No Diceparser Object"
-msgstr ""
+msgstr "Žádný objekt Diceparser"
 
 #: src/libraries/core/src/data/cleveruri.cpp:217
 msgctxt "QObject|"
@@ -3313,7 +3303,7 @@ msgstr "Vnitřní"
 #: src/libraries/core/src/data/cleveruri.cpp:217
 msgctxt "QObject|"
 msgid "Linked"
-msgstr ""
+msgstr "Propojeno"
 
 #: src/libraries/core/src/data/cleveruri.cpp:222
 msgctxt "QObject|"
@@ -3354,11 +3344,13 @@ msgstr "Obrázek"
 msgctxt "ChatroomSplitterModel|"
 msgid "[move right] Source or destination chatroom does not exist."
 msgstr ""
+"[posunout doprava] Zdrojová nebo cílová místnost pro konverzaci neexistuje."
 
 #: src/libraries/core/src/model/chatroomsplittermodel.cpp:206
 msgctxt "ChatroomSplitterModel|"
 msgid "[move left] Source or destination chatroom does not exist."
 msgstr ""
+"[posunout doleva] Zdrojová nebo cílová místnost pro konverzaci neexistuje."
 
 #: src/libraries/core/src/model/colormodel.cpp:44
 msgctxt "ColorModel|"
@@ -3408,7 +3400,7 @@ msgstr "Typ"
 #: src/libraries/core/src/model/mediamodel.cpp:236
 msgctxt "MediaModel|"
 msgid "Date Added"
-msgstr ""
+msgstr "Datum přidání"
 
 #: src/libraries/core/src/model/mediamodel.cpp:236
 msgctxt "MediaModel|"
@@ -3419,7 +3411,7 @@ msgstr "Datum změny"
 #: src/libraries/core/src/model/messagemodel.cpp:107
 msgctxt "MessageModel|"
 msgid "Invalid Person"
-msgstr ""
+msgstr "Nezpůsobilá osoba"
 
 #: src/libraries/core/src/model/musicmodel.cpp:32
 msgctxt "MusicModel|"
@@ -3444,7 +3436,7 @@ msgstr "Popis"
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:128
 msgctxt "NonPlayableCharacterModel|"
 msgid "GM Details"
-msgstr ""
+msgstr "Podrobnosti o GM"
 
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:128
 msgctxt "NonPlayableCharacterModel|"
@@ -3459,27 +3451,27 @@ msgstr "Barva"
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:129
 msgctxt "NonPlayableCharacterModel|"
 msgid "Min HP"
-msgstr ""
+msgstr "Min. HP"
 
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:129
 msgctxt "NonPlayableCharacterModel|"
 msgid "Current HP"
-msgstr ""
+msgstr "Aktuální HP"
 
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:129
 msgctxt "NonPlayableCharacterModel|"
 msgid "Max HP"
-msgstr ""
+msgstr "Max. HP"
 
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:129
 msgctxt "NonPlayableCharacterModel|"
 msgid "Initiative"
-msgstr ""
+msgstr "Iniciativa"
 
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:129
 msgctxt "NonPlayableCharacterModel|"
 msgid "Distance Per turn"
-msgstr ""
+msgstr "Vzdálenost na kolo"
 
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:130
 msgctxt "NonPlayableCharacterModel|"
@@ -3489,12 +3481,12 @@ msgstr "Stav"
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:130
 msgctxt "NonPlayableCharacterModel|"
 msgid "Life Color"
-msgstr ""
+msgstr "Živé barvy"
 
 #: src/libraries/core/src/model/nonplayablecharactermodel.cpp:130
 msgctxt "NonPlayableCharacterModel|"
 msgid "Init Command"
-msgstr ""
+msgstr "Příkaz init"
 
 #: src/libraries/core/src/model/palettemodel.cpp:75
 msgctxt "PaletteModel|"
@@ -3554,7 +3546,7 @@ msgstr "Skryté"
 #: src/libraries/core/src/model/patternmodel.cpp:34
 msgctxt "PatternModel|"
 msgid "NoGrid"
-msgstr ""
+msgstr "Bez mřížky"
 
 #: src/libraries/core/src/model/patternmodel.cpp:34
 msgctxt "PatternModel|"
@@ -3582,6 +3574,12 @@ msgid ""
 "Distance Per Turn: %6\n"
 "type: %7\n"
 msgstr ""
+"%1:\n"
+"HP: %2/%3\n"
+"Stav: %4\n"
+"Hodnota iniciativy: %5\n"
+"Vzdálenost na kolo: %6\n"
+"typ: %7\n"
 
 #: src/libraries/core/src/model/playermodel.cpp:196
 msgctxt "PlayerModel|"
@@ -3596,18 +3594,18 @@ msgstr "PC"
 #: src/libraries/core/src/model/playermodel.cpp:268
 msgctxt "PlayerModel|"
 msgid "Players List"
-msgstr ""
+msgstr "Seznam hráčů"
 
 #: src/libraries/core/src/model/playermodel.cpp:495
 msgctxt "PlayerModel|"
 msgid "Duplicated player or uuid"
-msgstr ""
+msgstr "Duplicitní hráč nebo UUID"
 
 #: src/libraries/core/src/model/profilemodel.cpp:116
 #: src/libraries/core/src/undoCmd/addlocalcharactercommand.cpp:36
 msgctxt "QObject|"
 msgid "Unknown Character"
-msgstr ""
+msgstr "Neznámá postava"
 
 #: src/libraries/core/src/model/profilemodel.cpp:165
 msgctxt "ProfileModel|"
@@ -3648,7 +3646,7 @@ msgstr "Heslo kanálu"
 #, qt-format
 msgctxt "ChannelModel|"
 msgid "Channel %1 required password:"
-msgstr ""
+msgstr "Kanál %1 vyžaduje heslo:"
 
 #: src/libraries/core/src/network/characterdatamodel.cpp:78
 msgctxt "CharacterDataModel|"
@@ -3658,27 +3656,27 @@ msgstr "Žádný avatar"
 #: src/libraries/core/src/network/characterdatamodel.cpp:150
 msgctxt "CharacterDataModel|"
 msgid "New Character"
-msgstr ""
+msgstr "Nová postava"
 
 #: src/libraries/core/src/network/clientconnection.cpp:97
 msgctxt "ClientConnection|"
 msgid "Socket is null"
-msgstr ""
+msgstr "Socket je null"
 
 #: src/libraries/core/src/network/clientconnection.cpp:102
 msgctxt "ClientConnection|"
 msgid "Socket is not writable"
-msgstr ""
+msgstr "Socket není zapisovatelný"
 
 #: src/libraries/core/src/network/clientconnection.cpp:124
 msgctxt "ClientConnection|"
 msgid "Transmission error:"
-msgstr ""
+msgstr "Chyba přenosu:"
 
 #: src/libraries/core/src/network/clientmanager.cpp:126
 msgctxt "ClientManager|"
 msgid "Connection to the server has been closed."
-msgstr ""
+msgstr "Připojení k serveru bylo ukončeno."
 
 #: src/libraries/core/src/network/connectionprofile.cpp:6
 msgctxt "QObject|"
@@ -3686,9 +3684,6 @@ msgid "Player"
 msgstr "Hráč"
 
 #: src/libraries/core/src/network/connectionprofile.cpp:77
-#, fuzzy
-#| msgctxt "QObject|"
-#| msgid "Unknown"
 msgctxt "ConnectionProfile|"
 msgid "Unknown"
 msgstr "Neznámý"
@@ -3696,13 +3691,13 @@ msgstr "Neznámý"
 #: src/libraries/core/src/network/rserver.cpp:66
 msgctxt "RServer|"
 msgid "[Server] Start Listening"
-msgstr ""
+msgstr "[Server] Spustit naslouchání"
 
 #: src/libraries/core/src/network/serverconnectionmanager.cpp:237
 #, qt-format
 msgctxt "ServerConnectionManager|"
 msgid "Authentification as Admin fails: %2 - %1, Wrong password."
-msgstr ""
+msgstr "Ověření jako správce se nezdařilo: %2 – %1, nesprávné heslo."
 
 #: src/libraries/core/src/network/serverconnectionmanager.cpp:263
 #, qt-format
@@ -3710,6 +3705,8 @@ msgctxt "ServerConnectionManager|"
 msgid ""
 "Authentification fails: %1 try to connect to the server with wrong password."
 msgstr ""
+"Ověření se nezdařilo: %1 se pokusil(a) připojit k serveru s nesprávným "
+"heslem."
 
 #: src/libraries/core/src/network/serverconnectionmanager.cpp:273
 #, qt-format
@@ -3767,7 +3764,7 @@ msgstr ""
 #, qt-format
 msgctxt "UpnpNat|"
 msgid "Something went wrong: %1"
-msgstr ""
+msgstr "Došlo k chybě: %1"
 
 #: src/libraries/core/src/services/ipchecker.cpp:37
 msgctxt "IpChecker|"
@@ -3838,12 +3835,9 @@ msgid "PC Token"
 msgstr ""
 
 #: src/libraries/core/src/undoCmd/addvmapitem.cpp:45
-#, fuzzy
-#| msgctxt "BorderListEditor|"
-#| msgid "Right"
 msgctxt "QObject|"
 msgid "Light"
-msgstr "Vpravo"
+msgstr "Světlo"
 
 #: src/libraries/core/src/undoCmd/addvmapitem.cpp:46
 msgctxt "QObject|"
@@ -3914,7 +3908,7 @@ msgstr "Otevřít %1"
 #, qt-format
 msgctxt "QObject|"
 msgid "Remove character %1"
-msgstr "Odstranit znak %1"
+msgstr "Odstranit postavu %1"
 
 #: src/libraries/core/src/undoCmd/removemediacontrollercommand.cpp:40
 #, qt-format
@@ -3950,7 +3944,7 @@ msgstr "'%1' není prázdný"
 #, qt-format
 msgctxt "CampaignUpdater|"
 msgid "Could not create '%1'"
-msgstr ""
+msgstr "Nelze vytvořit '%1'"
 
 #: src/libraries/core/src/worker/fileserializer.cpp:132
 #, qt-format
@@ -4004,7 +3998,7 @@ msgstr ""
 #, qt-format
 msgctxt "QObject|"
 msgid "Mindmap (%1)"
-msgstr ""
+msgstr "Myšlenková mapa (%1)"
 
 #: src/libraries/core/src/worker/utilshelper.cpp:212
 msgctxt "QObject|"
@@ -4024,17 +4018,17 @@ msgstr "Minut"
 #: src/libraries/core/src/worker/utilshelper.cpp:215
 msgctxt "QObject|"
 msgid "Character Sheet"
-msgstr ""
+msgstr "Charakteristika postavy"
 
 #: src/libraries/core/src/worker/utilshelper.cpp:216
 msgctxt "QObject|"
 msgid "Mindmap"
-msgstr ""
+msgstr "Myšlenková mapa"
 
 #: src/libraries/core/src/worker/utilshelper.cpp:217
 msgctxt "QObject|"
 msgid "Shared Notes"
-msgstr ""
+msgstr "Sdílené poznámky"
 
 #: src/libraries/core/src/worker/utilshelper.cpp:218
 msgctxt "QObject|"
@@ -4044,7 +4038,7 @@ msgstr "PDF"
 #: src/libraries/core/src/worker/utilshelper.cpp:219
 msgctxt "QObject|"
 msgid "Webview"
-msgstr ""
+msgstr "Webview"
 
 #: src/libraries/dicephysics/data/dicemodel.cpp:283
 #, qt-format
@@ -4053,20 +4047,14 @@ msgid "# 3D Roll: Distance %1 - Time %2 - Rotation %3"
 msgstr ""
 
 #: src/libraries/dicephysics/qml/Main.qml:41
-#, fuzzy
-#| msgctxt "ColumnDefinitionDialog|"
-#| msgid "Dialog"
 msgctxt "Main|"
 msgid "(Dialog)"
-msgstr "Dialog"
+msgstr "(Dialog)"
 
 #: src/libraries/dicephysics/qml/Main.qml:52
-#, fuzzy
-#| msgctxt "MRichTextEdit|"
-#| msgid "Select an image"
 msgctxt "Main|"
 msgid "Select All dice"
-msgstr "Vyberte obrázek"
+msgstr "Vybrat všechny kostky"
 
 #: src/libraries/dicephysics/qml/Main.qml:59
 #, fuzzy
@@ -4093,17 +4081,14 @@ msgid "Remove all dice"
 msgstr "Vyberte obrázek"
 
 #: src/libraries/dicephysics/qml/Main.qml:80
-#, fuzzy
-#| msgctxt "SettingsPage|"
-#| msgid "Settings"
 msgctxt "Main|"
 msgid "Reset Settings"
-msgstr "Nastavení"
+msgstr "Obnovit nastavení"
 
 #: src/libraries/dicephysics/qml/SideMenu.qml:63
 msgctxt "SideMenu|"
 msgid "Dice Size:"
-msgstr ""
+msgstr "Velikost kostky:"
 
 #: src/libraries/dicephysics/qml/SideMenu.qml:196
 msgctxt "SideMenu|"
@@ -4144,13 +4129,13 @@ msgstr ""
 #: src/libraries/dicephysics/qml/SideMenu.qml:257
 msgctxt "SideMenu|"
 msgid "(Experimental)"
-msgstr ""
+msgstr "(Experimentální)"
 
 #: src/libraries/dicephysics/qml/SideMenu.qml:269
 #, qt-format
 msgctxt "SideMenu|"
 msgid "Duration: %1s"
-msgstr ""
+msgstr "Doba trvání: %1 s"
 
 #: src/libraries/dicephysics/qml/SideMenu.qml:270
 msgctxt "SideMenu|"
@@ -4197,7 +4182,7 @@ msgstr "Přidat šipku"
 #: src/libraries/mindmap/resources/qml/ButtonGrid.qml:93
 msgctxt "ButtonGrid|"
 msgid "Remove selected Items"
-msgstr ""
+msgstr "Odstranit vybrané položky"
 
 #: src/libraries/mindmap/resources/qml/ButtonGrid.qml:100
 msgctxt "ButtonGrid|"
@@ -4320,12 +4305,9 @@ msgid "Automatic Spacing"
 msgstr ""
 
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:22
-#, fuzzy
-#| msgctxt "campaign::AntagonistBoard|"
-#| msgid "Change Image"
 msgctxt "NodeSettingPopup|"
 msgid "Choose Image..."
-msgstr "Změnit obrázek"
+msgstr "Vybrat obrázek..."
 
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:34
 #, fuzzy
@@ -4338,7 +4320,7 @@ msgstr "Vyberte obrázek"
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:40
 msgctxt "NodeSettingPopup|"
 msgid "Url"
-msgstr ""
+msgstr "Url"
 
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:77
 msgctxt "NodeSettingPopup|"
@@ -4353,33 +4335,24 @@ msgstr "Popis"
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:91
 msgctxt "NodeSettingPopup|"
 msgid "tags:"
-msgstr "Značky:"
+msgstr "značky:"
 
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:99
-#, fuzzy
-#| msgctxt "AntagonistBoard|"
-#| msgid "Avatar:"
 msgctxt "NodeSettingPopup|"
 msgid "Avatar:"
 msgstr "Avatar:"
 
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:104
-#, fuzzy
-#| msgctxt "MainWindow|"
-#| msgid "Load View"
 msgctxt "NodeSettingPopup|"
 msgid "Load"
-msgstr "Načíst pohled"
+msgstr "Načíst"
 
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:108
 msgctxt "NodeSettingPopup|"
 msgid "Set URL"
-msgstr ""
+msgstr "Nastavit URL"
 
 #: src/libraries/mindmap/resources/qml/NodeSettingPopup.qml:113
-#, fuzzy
-#| msgctxt "RGraphicsView|"
-#| msgid "Remove"
 msgctxt "NodeSettingPopup|"
 msgid "Remove"
 msgstr "Odstranit"
@@ -4538,12 +4511,12 @@ msgstr ""
 #: src/libraries/qml_views/Campaign/IntegrityPage.qml:88
 msgctxt "IntegrityPage|"
 msgid "Delete file from Disk"
-msgstr ""
+msgstr "Smazat soubor z disku"
 
 #: src/libraries/qml_views/CustomItems/PermissionFrame.qml:8
 msgctxt "PermissionFrame|"
 msgid "Permission"
-msgstr ""
+msgstr "Oprávnění"
 
 #: src/libraries/qml_views/CustomItems/PermissionFrame.qml:19
 msgctxt "PermissionFrame|"
@@ -4553,7 +4526,7 @@ msgstr "Vše"
 #: src/libraries/qml_views/CustomItems/PersonEdit.qml:50
 msgctxt "PersonEdit|"
 msgid "No Image"
-msgstr ""
+msgstr "Žádný obrázek"
 
 #: src/libraries/qml_views/CustomItems/PersonEdit.qml:60
 msgctxt "PersonEdit|"
@@ -4611,7 +4584,7 @@ msgstr "Příkaz: %1"
 #: src/libraries/qml_views/InstantMessaging/InstantMessagingEditText.qml:169
 msgctxt "InstantMessagingEditText|"
 msgid "Send"
-msgstr ""
+msgstr "Odeslat"
 
 #: src/libraries/qml_views/InstantMessaging/InstantMessagingMain.qml:46
 msgctxt "InstantMessagingMain|"
@@ -4636,17 +4609,17 @@ msgstr ""
 #: src/libraries/qml_views/InstantMessaging/InstantMessagingMain.qml:63
 msgctxt "InstantMessagingMain|"
 msgid "Detach"
-msgstr ""
+msgstr "Odpojit"
 
 #: src/libraries/qml_views/InstantMessaging/RecipiantsView.qml:35
 msgctxt "RecipiantsView|"
 msgid "Players:"
-msgstr ""
+msgstr "Hráči:"
 
 #: src/libraries/qml_views/InstantMessaging/RecipiantsView.qml:38
 msgctxt "RecipiantsView|"
 msgid "All"
-msgstr ""
+msgstr "Vše"
 
 #: src/libraries/qml_views/InstantMessaging/RecipiantsView.qml:79
 msgctxt "RecipiantsView|"
@@ -4736,12 +4709,12 @@ msgstr ""
 #: src/libraries/qml_views/views/ConnectionForm.qml:249
 msgctxt "ConnectionForm|"
 msgid "Characters"
-msgstr "Znaky"
+msgstr "Postavy"
 
 #: src/libraries/qml_views/views/ConnectionForm.qml:325
 msgctxt "ConnectionForm|"
 msgid "Save profiles"
-msgstr ""
+msgstr "Uložit profily"
 
 #: src/libraries/qml_views/views/ConnectionForm.qml:333
 msgctxt "ConnectionForm|"
@@ -4822,7 +4795,7 @@ msgstr "Otevřít soubor"
 #: src/libraries/rwidgets/customs/filedirchooser.cpp:132
 msgctxt "FileDirChooser|"
 msgid "Save File"
-msgstr ""
+msgstr "Uložit soubor"
 
 #: src/libraries/rwidgets/customs/imagepatheditor.cpp:98
 msgctxt "rwidgets::ImagePathEditor|"
@@ -4897,7 +4870,7 @@ msgstr ""
 #: src/libraries/rwidgets/customs/playerwidget.cpp:94
 msgctxt "PlayerWidget|"
 msgid "Remove Song"
-msgstr ""
+msgstr "Odstranit skladbu"
 
 #: src/libraries/rwidgets/customs/playerwidget.cpp:116
 msgctxt "PlayerWidget|"
@@ -4966,7 +4939,7 @@ msgstr ""
 #: src/libraries/rwidgets/customs/playerwidget.ui:35
 msgctxt "PlayerWidgetUI|"
 msgid "muted"
-msgstr ""
+msgstr "ztlumené"
 
 #: src/libraries/rwidgets/customs/playerwidget.ui:98
 msgctxt "PlayerWidgetUI|"
@@ -5004,12 +4977,12 @@ msgstr ""
 #: src/libraries/rwidgets/customs/playerwidget.ui:278
 msgctxt "PlayerWidgetUI|"
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #: src/libraries/rwidgets/customs/playerwidget.ui:305
 msgctxt "PlayerWidgetUI|"
 msgid "add directory"
-msgstr ""
+msgstr "přidat adresář"
 
 #: src/libraries/rwidgets/customs/playerwidget.ui:308
 msgctxt "PlayerWidgetUI|"
@@ -5019,7 +4992,7 @@ msgstr ""
 #: src/libraries/rwidgets/customs/playerwidget.ui:319
 msgctxt "PlayerWidgetUI|"
 msgid "remove Path"
-msgstr ""
+msgstr "odstranit cestu"
 
 #: src/libraries/rwidgets/customs/playerwidget.ui:322
 msgctxt "PlayerWidgetUI|"
@@ -5039,7 +5012,7 @@ msgstr ""
 #: src/libraries/rwidgets/customs/playerwidget.ui:347
 msgctxt "PlayerWidgetUI|"
 msgid "move down"
-msgstr ""
+msgstr "posunout dolů"
 
 #: src/libraries/rwidgets/customs/playerwidget.ui:350
 msgctxt "PlayerWidgetUI|"
@@ -5068,7 +5041,7 @@ msgstr "Otočit"
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:259
 msgctxt "RGraphicsView|"
 msgid "To 360"
-msgstr ""
+msgstr "Až do 360"
 
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:260
 msgctxt "RGraphicsView|"
@@ -5108,7 +5081,7 @@ msgstr ""
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:309
 msgctxt "RGraphicsView|"
 msgid "Change Visibility"
-msgstr ""
+msgstr "Změnit viditelnost"
 
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:314
 msgctxt "RGraphicsView|"
@@ -5246,7 +5219,7 @@ msgstr "Objekt"
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:654
 msgctxt "RGraphicsView|"
 msgid "Character"
-msgstr "Znak"
+msgstr "Postava"
 
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:639
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:657
@@ -5295,7 +5268,7 @@ msgstr ""
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:711
 msgctxt "RGraphicsView|"
 msgid "All Characters"
-msgstr "Všechny znaky"
+msgstr "Všechny postavy"
 
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:697
 msgctxt "RGraphicsView|"
@@ -5935,7 +5908,7 @@ msgstr ""
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:182
 msgctxt "PreferencesDialogBox|"
 msgid "Every "
-msgstr "Každou"
+msgstr "Každou "
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:199
 msgctxt "PreferencesDialogBox|"
@@ -6003,7 +5976,7 @@ msgstr ""
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:368
 msgctxt "PreferencesDialogBox|"
 msgid "Character Sheet"
-msgstr ""
+msgstr "Charakteristika postavy"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:374
 msgctxt "PreferencesDialogBox|"
@@ -6038,17 +6011,17 @@ msgstr ""
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:462
 msgctxt "PreferencesDialogBox|"
 msgid "RCSE"
-msgstr ""
+msgstr "RCSE"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:468
 msgctxt "PreferencesDialogBox|"
 msgid "Path:"
-msgstr ""
+msgstr "Cesta:"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:478
 msgctxt "PreferencesDialogBox|"
 msgid "Parameters:"
-msgstr ""
+msgstr "Parametry:"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:485
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:518
@@ -6056,33 +6029,33 @@ msgstr ""
 #, qt-format
 msgctxt "PreferencesDialogBox|"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:495
 msgctxt "PreferencesDialogBox|"
 msgid "MindMap"
-msgstr ""
+msgstr "Myšlenková mapa"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:501
 msgctxt "PreferencesDialogBox|"
 msgid "Path"
-msgstr ""
+msgstr "Cesta"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:511
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:544
 msgctxt "PreferencesDialogBox|"
 msgid "Parameters"
-msgstr ""
+msgstr "Parametry"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:528
 msgctxt "PreferencesDialogBox|"
 msgid "Text Editor"
-msgstr ""
+msgstr "Textový editor"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:534
 msgctxt "PreferencesDialogBox|"
 msgid "TextLabel"
-msgstr ""
+msgstr "Textový popisek"
 
 #: src/libraries/rwidgets/dialogs/preferencesdialogbox.ui:574
 #, qt-format
@@ -6400,7 +6373,7 @@ msgstr "cm"
 #: src/libraries/rwidgets/dialogs/vmapwizzarddialog.ui:264
 msgctxt "MapWizzardDialog|"
 msgid "mile"
-msgstr " míle"
+msgstr "míle"
 
 #: src/libraries/rwidgets/dialogs/vmapwizzarddialog.ui:269
 msgctxt "MapWizzardDialog|"
@@ -6500,7 +6473,7 @@ msgstr "Bez"
 #: src/libraries/rwidgets/docks/antagonistboard.ui:301
 msgctxt "AntagonistBoard|"
 msgid "with"
-msgstr " s "
+msgstr "s"
 
 #: src/libraries/rwidgets/docks/antagonistboard.ui:131
 msgctxt "AntagonistBoard|"
@@ -6515,7 +6488,7 @@ msgstr "vyřadit:"
 #: src/libraries/rwidgets/docks/antagonistboard.ui:151
 msgctxt "AntagonistBoard|"
 msgid "tags: "
-msgstr "značky:"
+msgstr "značky: "
 
 #: src/libraries/rwidgets/docks/antagonistboard.ui:161
 msgctxt "AntagonistBoard|"
@@ -6615,7 +6588,7 @@ msgstr ""
 #: src/libraries/rwidgets/docks/antagonistboard.ui:556
 msgctxt "AntagonistBoard|"
 msgid "2d10"
-msgstr ""
+msgstr "2d10"
 
 #: src/libraries/rwidgets/docks/antagonistboard.ui:580
 msgctxt "AntagonistBoard|"
@@ -6756,7 +6729,7 @@ msgstr ""
 #: src/libraries/rwidgets/docks/campaigndock.cpp:56
 msgctxt "campaign::CampaignDock|"
 msgid "CharacterSheet"
-msgstr ""
+msgstr "Charakteristika postavy"
 
 #: src/libraries/rwidgets/docks/campaigndock.cpp:57
 msgctxt "campaign::CampaignDock|"
@@ -6874,7 +6847,7 @@ msgstr "Vykopnou uživatele"
 #: src/libraries/rwidgets/docks/channellistpanel.cpp:46
 msgctxt "ChannelListPanel|"
 msgid "Ban User"
-msgstr ""
+msgstr "Zablokovat uživatele"
 
 #: src/libraries/rwidgets/docks/channellistpanel.cpp:47
 msgctxt "ChannelListPanel|"
@@ -6955,7 +6928,7 @@ msgstr ""
 #: src/libraries/rwidgets/docks/vmaptoolbar.cpp:65
 msgctxt "VmapTopBar|"
 msgid "Hexagonal Grid"
-msgstr ""
+msgstr "Šestiúhelníková mřížka"
 
 #: src/libraries/rwidgets/docks/vmaptoolbar.cpp:84
 msgctxt "VmapTopBar|"
@@ -7252,7 +7225,7 @@ msgstr ""
 #: src/libraries/rwidgets/editors/mrichtextedit.ui:357
 msgctxt "MRichTextEdit|"
 msgid "Ordered list"
-msgstr ""
+msgstr "Seřazený seznam"
 
 #: src/libraries/rwidgets/editors/mrichtextedit.ui:376
 msgctxt "MRichTextEdit|"
@@ -7277,12 +7250,12 @@ msgstr "Zvýšit odsazení"
 #: src/libraries/rwidgets/editors/mrichtextedit.ui:441
 msgctxt "MRichTextEdit|"
 msgid "Text foreground color"
-msgstr ""
+msgstr "Barva textu v popředí"
 
 #: src/libraries/rwidgets/editors/mrichtextedit.ui:472
 msgctxt "MRichTextEdit|"
 msgid "Text background color"
-msgstr ""
+msgstr "Barva textu v pozadí"
 
 #: src/libraries/rwidgets/editors/mrichtextedit.ui:491
 msgctxt "MRichTextEdit|"
@@ -7360,12 +7333,12 @@ msgstr "&Soubor"
 #: src/libraries/rwidgets/editors/noteeditor/src/textedit.cpp:181
 msgctxt "TextEdit|"
 msgid "&Save"
-msgstr ""
+msgstr "&Uložit"
 
 #: src/libraries/rwidgets/editors/noteeditor/src/textedit.cpp:188
 msgctxt "TextEdit|"
 msgid "&Name..."
-msgstr ""
+msgstr "&Název..."
 
 #: src/libraries/rwidgets/editors/noteeditor/src/textedit.cpp:192
 msgctxt "TextEdit|"
@@ -7375,7 +7348,7 @@ msgstr ""
 #: src/libraries/rwidgets/editors/noteeditor/src/textedit.cpp:192
 msgctxt "TextEdit|"
 msgid "Name"
-msgstr ""
+msgstr "Název"
 
 #: src/libraries/rwidgets/editors/noteeditor/src/textedit.cpp:201
 msgctxt "TextEdit|"
@@ -7610,7 +7583,7 @@ msgstr "Najít:"
 #: src/libraries/rwidgets/editors/sharededitor/finddialog.ui:83
 msgctxt "FindDialog|"
 msgid "Replace With:"
-msgstr ""
+msgstr "Nahradit za:"
 
 #: src/libraries/rwidgets/editors/sharededitor/finddialog.ui:110
 msgctxt "FindDialog|"
@@ -7817,7 +7790,7 @@ msgstr "Editor kódu:"
 #: src/libraries/rwidgets/editors/sharededitor/preferencesdialog.ui:206
 msgctxt "PreferencesDialog|"
 msgid "Courier 12"
-msgstr ""
+msgstr "Courier 12"
 
 #: src/libraries/rwidgets/editors/sharededitor/preferencesdialog.ui:82
 #: src/libraries/rwidgets/editors/sharededitor/preferencesdialog.ui:158
@@ -7851,7 +7824,7 @@ msgstr "Sdílení"
 #: src/libraries/rwidgets/editors/sharededitor/preferencesdialog.ui:289
 msgctxt "PreferencesDialog|"
 msgid "Announcing:"
-msgstr ""
+msgstr "Oznámení:"
 
 #: src/libraries/rwidgets/editors/sharededitor/preferencesdialog.ui:311
 msgctxt "PreferencesDialog|"
@@ -7878,9 +7851,6 @@ msgid "ReadWrite"
 msgstr "Čtení a zápis"
 
 #: src/libraries/rwidgets/editors/sharededitor/sharednote.cpp:58
-#, fuzzy
-#| msgctxt "ParticipantModel|"
-#| msgid "Read Only"
 msgctxt "SharedNote|"
 msgid "ReadOnly"
 msgstr "Pouze ke čtení"
@@ -8373,12 +8343,12 @@ msgstr "Teplota"
 #: src/libraries/rwidgets/gmtoolbox/UnitConvertor/unitmodel.cpp:10
 msgctxt "QObject|"
 msgid "MASS"
-msgstr ""
+msgstr "Hmotnost"
 
 #: src/libraries/rwidgets/gmtoolbox/UnitConvertor/unitmodel.cpp:11
 msgctxt "QObject|"
 msgid "OTHER"
-msgstr ""
+msgstr "Jiné"
 
 #: src/libraries/rwidgets/gmtoolbox/UnitConvertor/unitmodel.cpp:170
 msgctxt "GMTOOL::UnitModel|"
@@ -8408,7 +8378,7 @@ msgstr ""
 #: src/libraries/rwidgets/graphicsItems/characteritem.cpp:356
 msgctxt "CharacterItem|"
 msgid "Change State"
-msgstr ""
+msgstr "Změnit stav"
 
 #: src/libraries/rwidgets/graphicsItems/characteritem.cpp:382
 msgctxt "CharacterItem|"
@@ -8448,7 +8418,7 @@ msgstr "Uzavřít cestu"
 #: src/libraries/rwidgets/graphicsItems/pathitem.cpp:148
 msgctxt "PathItem|"
 msgid "Fill Path"
-msgstr ""
+msgstr "Cesta výplně"
 
 #: src/libraries/rwidgets/graphicsItems/textitem.cpp:139
 msgctxt "TextItem|"
@@ -8488,7 +8458,7 @@ msgstr "Elipsa"
 #: src/libraries/rwidgets/graphicsItems/visualitem.cpp:43
 msgctxt "QObject|"
 msgid "Rect"
-msgstr ""
+msgstr "Oblast"
 
 #: src/libraries/rwidgets/graphicsItems/visualitem.cpp:43
 msgctxt "QObject|"
@@ -8512,7 +8482,7 @@ msgstr ""
 #: src/libraries/rwidgets/mediacontainers/charactersheetwindow.cpp:109
 msgctxt "CharacterSheetWindow|"
 msgid "Unknown"
-msgstr ""
+msgstr "Neznámé"
 
 #: src/libraries/rwidgets/mediacontainers/charactersheetwindow.cpp:223
 #, qt-format
@@ -8592,17 +8562,17 @@ msgstr "%1 - Obrázek"
 #, qt-format
 msgctxt "Image|"
 msgid "%1 - (Picture : %2)"
-msgstr ""
+msgstr "%1 - (Obrázek : %2)"
 
 #: src/libraries/rwidgets/mediacontainers/image.cpp:209
 msgctxt "Image|"
 msgid "Shared"
-msgstr ""
+msgstr "Sdílené"
 
 #: src/libraries/rwidgets/mediacontainers/image.cpp:209
 msgctxt "Image|"
 msgid "Unshared"
-msgstr ""
+msgstr "Nesdílené"
 
 #: src/libraries/rwidgets/mediacontainers/image.cpp:214
 msgctxt "Image|"
@@ -8745,12 +8715,12 @@ msgstr "Pozastavit"
 #: src/libraries/rwidgets/mediacontainers/image.cpp:348
 msgctxt "Image|"
 msgid "Share"
-msgstr ""
+msgstr "Sdílet"
 
 #: src/libraries/rwidgets/mediacontainers/image.cpp:346
 msgctxt "Image|"
 msgid "Stop Sharing"
-msgstr ""
+msgstr "Zastavit sdílení"
 
 #: src/libraries/rwidgets/mediacontainers/instantmessagingview.cpp:92
 msgctxt "InstantMessagingView|"
@@ -8776,13 +8746,13 @@ msgstr ""
 #, qt-format
 msgctxt "MindMapView|"
 msgid "%1 - Mindmap"
-msgstr ""
+msgstr "%1 - Myšlenková mapa"
 
 #: src/libraries/rwidgets/mediacontainers/mindmapview.cpp:155
 #, qt-format
 msgctxt "MindMapView|"
 msgid "%1 [%2] - Mindmap"
-msgstr ""
+msgstr "%1 [%2] - Myšlenková mapa"
 
 #: src/libraries/rwidgets/mediacontainers/mindmapview.cpp:157
 msgctxt "MindMapView|"
@@ -8792,13 +8762,13 @@ msgstr ""
 #: src/libraries/rwidgets/mediacontainers/mindmapview.cpp:157
 msgctxt "MindMapView|"
 msgid "ReadOnly"
-msgstr ""
+msgstr "Pouze ke čtení"
 
 #: src/libraries/rwidgets/mediacontainers/pdfviewer.cpp:98
 #, qt-format
 msgctxt "PdfViewer|"
 msgid "%1 - PDFViewer"
-msgstr ""
+msgstr "%1 - Prohlížeč pdf"
 
 #: src/libraries/rwidgets/mediacontainers/pdfviewer.cpp:346
 msgctxt "PdfViewer|"
@@ -8971,7 +8941,7 @@ msgstr ""
 #: src/libraries/rwidgets/mediacontainers/vmapframe.cpp:50
 msgctxt "QObject|"
 msgid "All Permissions"
-msgstr ""
+msgstr "Veškerá oprávnění"
 
 #: src/libraries/rwidgets/mediacontainers/vmapframe.cpp:60
 msgctxt "QObject|"
@@ -9059,7 +9029,7 @@ msgstr "Sdílet HTML"
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:27
 msgctxt "campaign::CampaignView|"
 msgid "Add directory…"
-msgstr ""
+msgstr "Přidat adresář…"
 
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:28
 msgctxt "campaign::CampaignView|"
@@ -9069,7 +9039,7 @@ msgstr "Smazat"
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:29
 msgctxt "campaign::CampaignView|"
 msgid "Current Directory"
-msgstr ""
+msgstr "Aktuální adresář"
 
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:30
 msgctxt "campaign::CampaignView|"
@@ -9109,7 +9079,7 @@ msgstr "Datum změny"
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:38
 msgctxt "campaign::CampaignView|"
 msgid "Open Externally"
-msgstr ""
+msgstr "Otevřít externě"
 
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:119
 msgctxt "campaign::CampaignView|"
@@ -9119,12 +9089,12 @@ msgstr "Poznámky"
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:122
 msgctxt "campaign::CampaignView|"
 msgid "Shared Notes"
-msgstr ""
+msgstr "Sdílené poznámky"
 
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:230
 msgctxt "campaign::CampaignView|"
 msgid "Open As…"
-msgstr ""
+msgstr "Otevřít jako…"
 
 #: src/libraries/rwidgets/modelviews/campaignview.cpp:242
 msgctxt "campaign::CampaignView|"
@@ -9149,7 +9119,7 @@ msgstr "Upravit název"
 #: src/libraries/rwidgets/modelviews/userlistview.cpp:54
 msgctxt "UserListView|"
 msgid "Change color…"
-msgstr "Změnit barvu..."
+msgstr "Změnit barvu…"
 
 #: src/libraries/rwidgets/modelviews/userlistview.cpp:55
 #, fuzzy
@@ -9160,9 +9130,6 @@ msgid "Add Local character"
 msgstr "Přidat znak"
 
 #: src/libraries/rwidgets/modelviews/userlistview.cpp:56
-#, fuzzy
-#| msgctxt "SelectConnectionProfileDialog|"
-#| msgid "Remove character"
 msgctxt "UserListView|"
 msgid "Remove character"
 msgstr "Odstranit postavu"
@@ -9313,20 +9280,14 @@ msgid "Highlighter"
 msgstr "Zvýraznění"
 
 #: src/libraries/rwidgets/toolbars/vtoolbar.cpp:166
-#, fuzzy
-#| msgctxt "BorderListEditor|"
-#| msgid "Right"
 msgctxt "ToolBox|"
 msgid "Light"
-msgstr "Vpravo"
+msgstr "Světlo"
 
 #: src/libraries/rwidgets/toolbars/vtoolbar.cpp:168
-#, fuzzy
-#| msgctxt "TestCharacterStateModel|"
-#| msgid "Lightly Wounded"
 msgctxt "ToolBox|"
 msgid "Light Source"
-msgstr "Lehce raněný"
+msgstr "Zdroj světla"
 
 #: src/libraries/rwidgets/toolbars/vtoolbar.cpp:170
 msgctxt "ToolBox|"
