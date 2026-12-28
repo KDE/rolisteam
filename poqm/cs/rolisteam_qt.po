@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-26 22:59+0100\n"
+"PO-Revision-Date: 2026-12-27 23:28+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Poedit 3.10\n"
 "X-Qt-Contexts: true\n"
 
 #: src/binaries/3DDicer/AliasesPage.qml:9
@@ -3179,7 +3179,7 @@ msgstr "Text"
 #: src/libraries/core/src/controller/networkcontroller.cpp:132
 msgctxt "NetworkController|"
 msgid "[Upnp] Successful mapping port: "
-msgstr "[UPnP] Úspěšné přiřazení portu:"
+msgstr "[UPnP] Úspěšné přiřazení portu: "
 
 #: src/libraries/core/src/controller/networkcontroller.cpp:200
 msgctxt "NetworkController|"
@@ -4668,7 +4668,7 @@ msgstr "Port:"
 #: src/libraries/qml_views/views/ConnectionForm.qml:163
 msgctxt "ConnectionForm|"
 msgid "Host the game"
-msgstr "Hostit hru"
+msgstr "Hostovat hru"
 
 #: src/libraries/qml_views/views/ConnectionForm.qml:170
 msgctxt "ConnectionForm|"
@@ -4821,7 +4821,7 @@ msgstr "Ztlumit hlasitost"
 #: src/libraries/rwidgets/customs/playerwidget.cpp:77
 msgctxt "PlayerWidget|"
 msgid "load TableTopAudio.com playlist"
-msgstr "Načíst seznam skladeb z TableTopAudio.com"
+msgstr "načíst seznam skladeb z TableTopAudio.com"
 
 #: src/libraries/rwidgets/customs/playerwidget.cpp:79
 msgctxt "PlayerWidget|"
@@ -5000,7 +5000,7 @@ msgstr "přesunout dolů"
 #: src/libraries/rwidgets/customs/playerwidget.ui:350
 msgctxt "PlayerWidgetUI|"
 msgid "Move down selected directory "
-msgstr "Přesunout vybraný adresář o úroveň níž"
+msgstr "Přesunout vybraný adresář o úroveň níž "
 
 #: src/libraries/rwidgets/customs/rgraphicsview.cpp:221
 #, qt-format
@@ -5302,7 +5302,7 @@ msgstr ""
 "Abychom toho dosáhli, usilovně pracujeme na tom, abychom vám mohli nabídnout "
 "stále více funkcí. Stávající funkce: sdílení map (se správou oprávnění), "
 "sdílení obrázků, hudba na pozadí, házení kostkami a další. Rolisteam je "
-"napsán s Qt."
+"napsán s Qt"
 
 #: src/libraries/rwidgets/dialogs/aboutrolisteam.cpp:61
 msgctxt "AboutRolisteam|"
@@ -7477,7 +7477,7 @@ msgstr ""
 #: src/libraries/rwidgets/editors/noteeditor/src/textedit.cpp:673
 msgctxt "TextEdit|"
 msgid "OpenOffice 2.4 file format OASIS "
-msgstr "Formát souboru OpenOffice 2.4 OASIS"
+msgstr "Formát souboru OpenOffice 2.4 OASIS "
 
 #: src/libraries/rwidgets/editors/sharededitor/announcedocumentdialog.ui:14
 msgctxt "AnnounceDocumentDialog|"
@@ -8676,7 +8676,7 @@ msgstr "Oddálit"
 #: src/libraries/rwidgets/mediacontainers/image.cpp:226
 msgctxt "Image|"
 msgid "Reduce zoom level"
-msgstr "snížit úroveň přiblížení"
+msgstr "Snížit úroveň přiblížení"
 
 #: src/libraries/rwidgets/mediacontainers/image.cpp:229
 msgctxt "Image|Zoom Out"
@@ -8721,7 +8721,7 @@ msgstr "Malé"
 #: src/libraries/rwidgets/mediacontainers/image.cpp:268
 msgctxt "Image|"
 msgid "Set the zoom level at 20% "
-msgstr "Nastavit úroveň přiblížení na 20%"
+msgstr "Nastavit úroveň přiblížení na 20% "
 
 #: src/libraries/rwidgets/mediacontainers/image.cpp:271
 msgctxt "Image|Set the zoom level at 20%"
