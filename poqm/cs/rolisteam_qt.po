@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-27 23:28+0100\n"
+"PO-Revision-Date: 2026-12-28 00:59+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -891,7 +891,7 @@ msgid ""
 "CharacterSheet\"><span style=\" text-decoration: underline; color:#007af4;"
 "\">wiki.rolisteam.org</span></a></p></body></html>"
 msgstr ""
-"<html><head/><body><p><span style=\" font-weight:600;\">Editor charakterůk "
+"<html><head/><body><p><span style=\" font-weight:600;\">Editor charakterů "
 "postav pro Rolisteam</span></p><p><br/></p><p>Tento software slouží k "
 "vytváření charakterů postav pro Rolisteam v1.8 a novější verze. <br/>Prosím, "
 "prostudujte si dokumentaci na: <a href=\"http://wiki.rolisteam.org/index.php/"
@@ -3778,7 +3778,7 @@ msgstr "Skrýt vektorovou mapu"
 #: src/libraries/core/src/undoCmd/addfogofwarchangecommand.cpp:28
 msgctxt "QObject|"
 msgid "Unveil vectorial map"
-msgstr "Zobrazit vektorovou mapu"
+msgstr "Odhalit vektorovou mapu"
 
 #: src/libraries/core/src/undoCmd/addlocalcharactercommand.cpp:28
 #, qt-format
@@ -4010,7 +4010,7 @@ msgstr "Obrázek"
 #: src/libraries/core/src/worker/utilshelper.cpp:214
 msgctxt "QObject|"
 msgid "Minutes"
-msgstr "Minut"
+msgstr "Zápisník"
 
 #: src/libraries/core/src/worker/utilshelper.cpp:215
 msgctxt "QObject|"
@@ -4744,7 +4744,7 @@ msgstr "Skrýt (pouze správce)"
 #: src/libraries/rwidgets/customs/colorselector.cpp:257
 msgctxt "ColorSelector|"
 msgid "Unveil (GM only)"
-msgstr "Zobrazit (pouze správce)"
+msgstr "Odhalit (pouze správce)"
 
 #: src/libraries/rwidgets/customs/colorselector.cpp:263
 msgctxt "ColorSelector|"
@@ -4754,7 +4754,7 @@ msgstr "Skrýt"
 #: src/libraries/rwidgets/customs/colorselector.cpp:264
 msgctxt "ColorSelector|"
 msgid "Unveil"
-msgstr "Zobrazit"
+msgstr "Odhalit"
 
 #: src/libraries/rwidgets/customs/colorselector.cpp:315
 #: src/libraries/rwidgets/customs/colorselector.cpp:331
@@ -9445,7 +9445,7 @@ msgstr "Spící"
 #: src/tests/auto/characterstatemodel/tst_characterstatemodel.cpp:104
 msgctxt "TestCharacterStateModel|"
 msgid "Bewitched"
-msgstr "Posedlý"
+msgstr "Očarovaný"
 
 #~ msgctxt "RGraphicsView|"
 #~ msgid "Properties"
